@@ -17,7 +17,7 @@
     },
     "apply_url": "https://remote.com/careers",
     "source_date": "2024-10-09",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-frontend-linear",
@@ -36,7 +36,7 @@
     },
     "apply_url": "https://linear.app/careers",
     "source_date": "2024-10-08",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-react-shopify",
@@ -56,7 +56,7 @@
     },
     "apply_url": "https://shopify.com/careers",
     "source_date": "2024-10-07",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-data-airbnb",
@@ -76,7 +76,7 @@
     },
     "apply_url": "https://careers.airbnb.com",
     "source_date": "2024-10-06",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-backend-stripe",
@@ -96,7 +96,7 @@
     },
     "apply_url": "https://stripe.com/jobs",
     "source_date": "2024-10-05",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-eng-ramp",
@@ -116,7 +116,7 @@
     },
     "apply_url": "https://ramp.com/careers",
     "source_date": "2024-10-04",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-sre-datadog",
@@ -136,7 +136,7 @@
     },
     "apply_url": "https://datadoghq.com/careers",
     "source_date": "2024-10-03",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-backend-cloudflare",
@@ -156,7 +156,7 @@
     },
     "apply_url": "https://cloudflare.com/careers",
     "source_date": "2024-10-02",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-ml-eng-anthropic",
@@ -176,7 +176,7 @@
     },
     "apply_url": "https://anthropic.com/careers",
     "source_date": "2024-10-01",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-ai-researcher-openai",
@@ -196,7 +196,7 @@
     },
     "apply_url": "https://openai.com/careers",
     "source_date": "2024-10-01",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-security-wiz",
@@ -216,7 +216,7 @@
     },
     "apply_url": "https://wiz.io/careers",
     "source_date": "2024-10-01",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-go-tailscale",
@@ -236,7 +236,7 @@
     },
     "apply_url": "https://tailscale.com/careers",
     "source_date": "2024-09-30",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-eng-zapier",
@@ -256,7 +256,7 @@
     },
     "apply_url": "https://zapier.com/jobs",
     "source_date": "2024-09-29",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-data-databricks",
@@ -276,7 +276,7 @@
     },
     "apply_url": "https://databricks.com/company/careers",
     "source_date": "2024-09-28",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-eng-brex",
@@ -296,7 +296,7 @@
     },
     "apply_url": "https://brex.com/careers",
     "source_date": "2024-09-26",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-eng-gitlab",
@@ -316,7 +316,7 @@
     },
     "apply_url": "https://about.gitlab.com/jobs",
     "source_date": "2024-09-25",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-eng-duolingo",
@@ -336,7 +336,7 @@
     },
     "apply_url": "https://duolingo.com/careers",
     "source_date": "2024-09-23",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-devops-github",
@@ -356,7 +356,7 @@
     },
     "apply_url": "https://github.com/about/careers",
     "source_date": "2024-09-22",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-ai-eng-cohere",
@@ -376,7 +376,7 @@
     },
     "apply_url": "https://cohere.com/careers",
     "source_date": "2024-09-20",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-mid-automattic",
@@ -396,7 +396,7 @@
     },
     "apply_url": "https://automattic.com/work-with-us",
     "source_date": "2024-09-19",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-eng-hashicorp",
@@ -416,7 +416,7 @@
     },
     "apply_url": "https://hashicorp.com/jobs",
     "source_date": "2024-09-18",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-python-posthog",
@@ -436,7 +436,7 @@
     },
     "apply_url": "https://posthog.com/careers",
     "source_date": "2024-09-17",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-ml-engineer-mistral",
@@ -456,7 +456,7 @@
     },
     "apply_url": "https://mistral.ai/careers",
     "source_date": "2024-09-15",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-security-crowdstrike",
@@ -476,7 +476,7 @@
     },
     "apply_url": "https://crowdstrike.com/careers",
     "source_date": "2024-09-15",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-support-fly",
@@ -496,7 +496,7 @@
     },
     "apply_url": "https://fly.io/jobs",
     "source_date": "2024-09-14",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-fullstack-notion",
@@ -516,7 +516,7 @@
     },
     "apply_url": "https://notion.so/careers",
     "source_date": "2024-09-12",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-rust-1password",
@@ -535,7 +535,7 @@
     },
     "apply_url": "https://1password.com/careers",
     "source_date": "2024-09-11",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-platform-vercel",
@@ -555,7 +555,7 @@
     },
     "apply_url": "https://vercel.com/careers",
     "source_date": "2024-09-10",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-design-canva",
@@ -575,7 +575,7 @@
     },
     "apply_url": "https://canva.com/careers",
     "source_date": "2024-09-09",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-qa-checkly",
@@ -595,7 +595,7 @@
     },
     "apply_url": "https://checklyhq.com/careers",
     "source_date": "2024-09-07",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-frontend-figma",
@@ -615,7 +615,7 @@
     },
     "apply_url": "https://figma.com/careers",
     "source_date": "2024-09-05",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-mobile-buffer",
@@ -635,7 +635,7 @@
     },
     "apply_url": "https://buffer.com/journey",
     "source_date": "2024-09-03",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-sre-pagerduty",
@@ -655,7 +655,7 @@
     },
     "apply_url": "https://pagerduty.com/careers",
     "source_date": "2024-09-01",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-eng-planetscale",
@@ -675,7 +675,7 @@
     },
     "apply_url": "https://planetscale.com/careers",
     "source_date": "2024-08-30",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-cloud-gruntwork",
@@ -695,7 +695,7 @@
     },
     "apply_url": "https://gruntwork.io/careers",
     "source_date": "2024-08-28",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-product-loom",
@@ -715,7 +715,7 @@
     },
     "apply_url": "https://loom.com/careers",
     "source_date": "2024-08-25",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-data-dbt",
@@ -735,7 +735,7 @@
     },
     "apply_url": "https://getdbt.com/careers",
     "source_date": "2024-08-20",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-eng-beehiiv",
@@ -755,7 +755,7 @@
     },
     "apply_url": "https://beehiiv.com/careers",
     "source_date": "2024-08-19",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-python-fastly",
@@ -775,7 +775,7 @@
     },
     "apply_url": "https://fastly.com/about/careers",
     "source_date": "2024-08-15",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
     "id": "seed-eng-health-olive",
@@ -795,1353 +795,595 @@
     },
     "apply_url": "https://oliveai.com/careers",
     "source_date": "2024-08-12",
-    "ingested_at": "2026-12-06T19:52:55.228265+00:00"
+    "ingested_at": "2026-12-07T06:20:55.562617+00:00"
   },
   {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-67785-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
+    "id": "arbeitnow-program-director-hardware-systems-all-genders-munich-bavaria-358130-skdse",
+    "role": "Program Director - Hardware Systems (All Genders)",
+    "company": "Skdse",
+    "location": "Munich, Bavaria",
     "tags": [
-      "purchasing"
+      "owe-v"
     ],
     "salary": {
       "min": null,
       "max": null,
       "currency": null
     },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-67785",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/skdse/program-director-hardware-systems-all-genders-munich-bavaria-358130",
+    "source_date": "1796615718",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
   },
   {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-428064-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
+    "id": "arbeitnow-senior-manager-programmatic-mensch-dusseldorf-hamburg-487228-wppmedia",
+    "role": "Senior Manager Programmatic (Mensch)",
+    "company": "wppmedia",
+    "location": "Düsseldorf; Hamburg",
     "tags": [
-      "purchasing"
+      "media management & delivery"
     ],
     "salary": {
       "min": null,
       "max": null,
       "currency": null
     },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-428064",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/wppmedia/senior-manager-programmatic-mensch-dusseldorf-hamburg-487228",
+    "source_date": "1796615717",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
   },
   {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-356567-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
+    "id": "arbeitnow-senior-manager-programmatic-mensch-hamburg-349226-wppmedia",
+    "role": "Senior Manager Programmatic (Mensch)",
+    "company": "wppmedia",
+    "location": "Hamburg",
     "tags": [
-      "purchasing"
+      "media management & delivery"
     ],
     "salary": {
       "min": null,
       "max": null,
       "currency": null
     },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-356567",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/wppmedia/senior-manager-programmatic-mensch-hamburg-349226",
+    "source_date": "1796615717",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
   },
   {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-178919-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
+    "id": "arbeitnow-talent-acquisition-partner-gtm-berlin-392761-moss",
+    "role": "Talent Acquisition Partner - GTM (f/m/d)",
+    "company": "Moss",
+    "location": "Berlin",
     "tags": [
-      "purchasing"
+      "enablement"
     ],
     "salary": {
       "min": null,
       "max": null,
       "currency": null
     },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-178919",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/moss/talent-acquisition-partner-gtm-berlin-392761",
+    "source_date": "1796614813",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
   },
   {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-220296-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
+    "id": "arbeitnow-werkstudent-software-development-ai-berlin-313078-promoscon",
+    "role": "Werkstudent (m/w/d) - Software Development & AI",
+    "company": "Promos Consult Gmbh",
+    "location": "Berlin",
     "tags": [
-      "purchasing"
+      "künstliche intelligenz",
+      "ai",
+      "software development",
+      "entwicklung"
     ],
     "salary": {
       "min": null,
       "max": null,
       "currency": null
     },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-220296",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/promos-consult-gmbh/werkstudent-software-development-ai-berlin-313078",
+    "source_date": "1796613187",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
   },
   {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-492962-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-492962",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-136878-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-136878",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-99607-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-99607",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-188009-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-188009",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-32881-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-32881",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-239883-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-239883",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-24298-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-24298",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-215428-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-215428",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-1078-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-1078",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-168900-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-168900",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-169770-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-169770",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-307565-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-307565",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-428468-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-428468",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-23648-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-23648",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-149330-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-149330",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-2363-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-2363",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-242879-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-242879",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-486098-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-486098",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-46113-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-46113",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-304359-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-304359",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-387876-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-387876",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-79745-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-79745",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-19191-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-19191",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-477198-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-477198",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-242917-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-242917",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-411198-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-411198",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-139693-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-139693",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-321025-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-321025",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-315642-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-315642",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-109724-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-109724",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-2857-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-2857",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-273063-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-273063",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-160221-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-160221",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-449239-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-449239",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-256793-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-256793",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-451607-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-451607",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-395001-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-395001",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-212690-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-212690",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-341000-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-341000",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-105231-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-105231",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-234057-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-234057",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-426176-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-426176",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-484105-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-484105",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-219576-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-219576",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-264792-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-264792",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-268518-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-268518",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-182276-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-182276",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-34809-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-34809",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-431799-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-431799",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-328251-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-328251",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-203601-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-203601",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-209705-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-209705",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-256127-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-256127",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-262690-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-262690",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-166012-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-166012",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-397953-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-397953",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-436124-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-436124",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-werkstudent-kundenberatung-fahrzeugankauf-390882-auto1group",
-    "role": "Werkstudent Kundenberatung & Fahrzeugankauf (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "purchasing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/werkstudent-kundenberatung-fahrzeugankauf-390882",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-teamleiter-werkstattleiter-kfz-fahrzeugbewertung-112829-auto1group",
-    "role": "Teamleiter / Werkstattleiter Kfz (m/w/d) – Fahrzeugbewertung",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "production"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/teamleiter-werkstattleiter-kfz-fahrzeugbewertung-112829",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-teamleiter-mechanik-kfz-meister-130040-auto1group",
-    "role": "Teamleiter Mechanik / KFZ Meister (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "production"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/teamleiter-mechanik-kfz-meister-130040",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-senior-social-media-manager-hq-berlin-bergmannstr-214bergmannstr-329833-auto1group",
-    "role": "Senior Social Media Manager (f/m/x)",
-    "company": "Auto1Group",
-    "location": "HQ Berlin - Bergmannstr 214|Bergmannstr",
-    "tags": [
-      "marketing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/senior-social-media-manager-hq-berlin-bergmannstr-214bergmannstr-329833",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-senior-robotics-engineer-hq-berlin-bergmannstr-214bergmannstr-285746-auto1group",
-    "role": "Senior Robotics Engineer (f/m/x)",
-    "company": "Auto1Group",
-    "location": "HQ Berlin - Bergmannstr 214|Bergmannstr",
-    "tags": [
-      "technology"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/senior-robotics-engineer-hq-berlin-bergmannstr-214bergmannstr-285746",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-senior-project-manager-automotive-hq-berlin-bergmannstr-214bergmannstr-372196-auto1group",
-    "role": "Senior Project Manager - Automotive (f/m/x)",
-    "company": "Auto1Group",
-    "location": "HQ Berlin - Bergmannstr 214|Bergmannstr",
-    "tags": [
-      "remarketing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/senior-project-manager-automotive-hq-berlin-bergmannstr-214bergmannstr-372196",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-senior-performance-marketing-manager-de-munchen-moosach-576-sultan-2026hanauer-str-68-290839-auto1group",
-    "role": "Senior Performance Marketing Manager (f/m/x)",
-    "company": "Auto1Group",
-    "location": "DE München-Moosach 576 SULTAN 2026|Hanauer Str. 68",
-    "tags": [
-      "marketing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/senior-performance-marketing-manager-de-munchen-moosach-576-sultan-2026hanauer-str-68-290839",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-senior-people-strategy-operations-manager-hq-berlin-bergmannstr-214bergmannstr-227365-auto1group",
-    "role": "Senior People Strategy & Operations Manager (m/w/d)",
-    "company": "Auto1Group",
-    "location": "HQ Berlin - Bergmannstr 214|Bergmannstr",
-    "tags": [
-      "people"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/senior-people-strategy-operations-manager-hq-berlin-bergmannstr-214bergmannstr-227365",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-senior-media-manager-offline-spanish-speaker-relocation-to-munich-hq-berlin-bergmannstr-214bergmannstr-57476-auto1group",
-    "role": "Senior Media Manager – Offline- Spanish speaker - Relocation to Munich",
-    "company": "Auto1Group",
-    "location": "HQ Berlin - Bergmannstr 214|Bergmannstr",
-    "tags": [
-      "marketing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/senior-media-manager-offline-spanish-speaker-relocation-to-munich-hq-berlin-bergmannstr-214bergmannstr-57476",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-senior-manager-digital-media-ctv-online-video-hq-berlin-bergmannstr-214bergmannstr-311779-auto1group",
-    "role": "Senior Manager Digital Media - CTV & Online Video (f/m/x)",
-    "company": "Auto1Group",
-    "location": "HQ Berlin - Bergmannstr 214|Bergmannstr",
-    "tags": [
-      "marketing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/senior-manager-digital-media-ctv-online-video-hq-berlin-bergmannstr-214bergmannstr-311779",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-senior-manager-automotive-warranty-and-services-expert-hq-berlin-bergmannstr-214bergmannstr-197627-auto1group",
-    "role": "Senior Manager - Automotive Warranty and Services Expert (f/m/x)",
-    "company": "Auto1Group",
-    "location": "HQ Berlin - Bergmannstr 214|Bergmannstr",
-    "tags": [
-      "retail"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/senior-manager-automotive-warranty-and-services-expert-hq-berlin-bergmannstr-214bergmannstr-197627",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-senior-business-development-manager-hq-berlin-bergmannstr-214bergmannstr-485879-auto1group",
-    "role": "Senior Business Development Manager (m/w/d)",
-    "company": "Auto1Group",
-    "location": "HQ Berlin - Bergmannstr 214|Bergmannstr",
-    "tags": [
-      "remarketing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/senior-business-development-manager-hq-berlin-bergmannstr-214bergmannstr-485879",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-senior-business-development-manager-c2b-retail-de-munchen-moosach-576-sultan-2026hanauer-str-68-194344-auto1group",
-    "role": "Senior Business Development Manager – C2B & Retail (f/m/x)",
-    "company": "Auto1Group",
-    "location": "DE München-Moosach 576 SULTAN 2026|Hanauer Str. 68",
-    "tags": [
-      "marketing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/senior-business-development-manager-c2b-retail-de-munchen-moosach-576-sultan-2026hanauer-str-68-194344",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-senior-aeo-seo-manager-de-munchen-moosach-576-sultan-2026hanauer-str-68-460458-auto1group",
-    "role": "Senior AEO & SEO Manager (f/m/x)",
-    "company": "Auto1Group",
-    "location": "DE München-Moosach 576 SULTAN 2026|Hanauer Str. 68",
-    "tags": [
-      "marketing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/senior-aeo-seo-manager-de-munchen-moosach-576-sultan-2026hanauer-str-68-460458",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
-  },
-  {
-    "id": "arbeitnow-mantenha-se-em-contacto-com-a-auto1-group-hq-berlin-bergmannstr-214bergmannstr-275156-auto1group",
-    "role": "Mantenha-se em contacto com a AUTO1 Group",
-    "company": "Auto1Group",
-    "location": "HQ Berlin - Bergmannstr 214|Bergmannstr",
+    "id": "arbeitnow-senior-sap-consultant-real-estate-management-re-re-fx-berlin-287113-promoscon",
+    "role": "Senior SAP Consultant (m/w/d) - Real Estate Management (RE, RE-FX)",
+    "company": "Promos Consult Gmbh",
+    "location": "Berlin",
     "tags": [],
     "salary": {
       "min": null,
       "max": null,
       "currency": null
     },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/mantenha-se-em-contacto-com-a-auto1-group-hq-berlin-bergmannstr-214bergmannstr-275156",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/promos-consult-gmbh/senior-sap-consultant-real-estate-management-re-re-fx-berlin-287113",
+    "source_date": "1796613187",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
   },
   {
-    "id": "arbeitnow-manten-el-contacto-con-auto1-group-hq-berlin-bergmannstr-214bergmannstr-266239-auto1group",
-    "role": "Mantén el contacto con AUTO1 Group",
-    "company": "Auto1Group",
-    "location": "HQ Berlin - Bergmannstr 214|Bergmannstr",
+    "id": "arbeitnow-senior-product-manager-ai-native-builder-berlin-7408-menlo79gm",
+    "role": "Senior Product Manager (AI-native Builder)",
+    "company": "Menlo79 Gmbh",
+    "location": "Berlin",
     "tags": [],
     "salary": {
       "min": null,
       "max": null,
       "currency": null
     },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/manten-el-contacto-con-auto1-group-hq-berlin-bergmannstr-214bergmannstr-266239",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/menlo79-gmbh/senior-product-manager-ai-native-builder-berlin-7408",
+    "source_date": "1796613186",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
   },
   {
-    "id": "arbeitnow-kfz-meister-als-teamleiter-fahrzeugtechnik-359303-auto1group",
-    "role": "KFZ-Meister als Teamleiter Fahrzeugtechnik (m/w/d)",
-    "company": "Auto1Group",
-    "location": "Remote (Worldwide)",
+    "id": "arbeitnow-senior-sales-manager-software-ai-solutions-rail-berlin-159163-menlo79gm",
+    "role": "(Senior) Sales Manager Software & AI Solutions Rail (m/w/d)",
+    "company": "Menlo79 Gmbh",
+    "location": "Berlin",
     "tags": [
-      "production"
+      "bahn",
+      "logistik",
+      "schiene",
+      "vertrieb",
+      "neukunden",
+      "key account"
     ],
     "salary": {
       "min": null,
       "max": null,
       "currency": null
     },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/kfz-meister-als-teamleiter-fahrzeugtechnik-359303",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/menlo79-gmbh/senior-sales-manager-software-ai-solutions-rail-berlin-159163",
+    "source_date": "1796613186",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
   },
   {
-    "id": "arbeitnow-head-of-product-growth-hq-berlin-bergmannstr-214bergmannstr-331931-auto1group",
-    "role": "Head of Product Growth (f/m/x)",
-    "company": "Auto1Group",
-    "location": "HQ Berlin - Bergmannstr 214|Bergmannstr",
+    "id": "arbeitnow-customer-lifecycle-director-berlin-160993-holy",
+    "role": "Customer Lifecycle Director (m/f/d)",
+    "company": "Holy",
+    "location": "Berlin",
+    "tags": [],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/holy/customer-lifecycle-director-berlin-160993",
+    "source_date": "1796613186",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-werkstudent-in-hr-administration-8-10h-woche-hamburg-232997-bataxgmb",
+    "role": "Werkstudent/in HR Administration (m/w/d) - 8-10h/Woche",
+    "company": "Ba Tax Gmbh",
+    "location": "Hamburg",
     "tags": [
+      "personalabteilung",
+      "hr",
+      "werkstudent",
+      "working student",
+      "werkstudentin",
+      "administration"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/ba-tax-gmbh/werkstudent-in-hr-administration-8-10h-woche-hamburg-232997",
+    "source_date": "1796613186",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-head-of-it-ai-security-berlin-35374-xude",
+    "role": "Head of IT, AI & Security (m/w/d)",
+    "company": "Xu De",
+    "location": "Berlin",
+    "tags": [
+      "it admistration",
+      "ai strategy",
+      "it security",
+      "cybersecurity"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/xu-de/head-of-it-ai-security-berlin-35374",
+    "source_date": "1796613186",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-projektleitung-versicherungs-software-all-genders-munchen-199932-globalsid",
+    "role": "Projektleitung Versicherungs-Software (all Genders)",
+    "company": "Global Side Gmbh",
+    "location": "München",
+    "tags": [
+      "projektmanagement",
+      "it",
+      "consulting",
+      "implementierung",
+      "software",
+      "private krankenversicherung",
+      "beihilfe",
+      "pkv",
+      "versicherung"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/global-side-gmbh/projektleitung-versicherungs-software-all-genders-munchen-199932",
+    "source_date": "1796613185",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-sales-manager-cloud-devops-remote-berlin-372830-stackmeist",
+    "role": "Sales Manager (m/w/d) Cloud & DevOps – Remote",
+    "company": "Stackmeister Gmbh",
+    "location": "Berlin",
+    "tags": [
+      "sales",
+      "sales manager",
+      "account executive",
+      "cloud",
+      "devops"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/stackmeister-gmbh/sales-manager-cloud-devops-remote-berlin-372830",
+    "source_date": "1796613184",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-account-executive-cloud-devops-remote-berlin-124602-stackmeist",
+    "role": "Account Executive (m/w/d) Cloud & DevOps – Remote",
+    "company": "Stackmeister Gmbh",
+    "location": "Berlin",
+    "tags": [
+      "account executive",
+      "sales",
+      "sales manager",
+      "cloud",
+      "devops"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/stackmeister-gmbh/account-executive-cloud-devops-remote-berlin-124602",
+    "source_date": "1796613184",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-praktikantin-organisationsentwicklung-evaluation-beteiligung-berlin-444883-imapgmbh",
+    "role": "Praktikant:in Organisationsentwicklung, Evaluation & Beteiligung",
+    "company": "Imap Gmbh 1",
+    "location": "Berlin",
+    "tags": [
+      "praktikum",
+      "evaluation",
+      "beteiligung",
+      "forschung",
+      "quantitativ",
+      "qualitativ",
+      "beratung",
+      "projektmanagement",
+      "prozesse",
+      "workshop",
+      "sozialwissenschaften"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/imap-gmbh-1/praktikantin-organisationsentwicklung-evaluation-beteiligung-berlin-444883",
+    "source_date": "1796613184",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-pr-manager-remote-oder-berlin-278905-getpressg",
+    "role": "Senior PR Manager (m/w/d) – Remote oder Berlin",
+    "company": "Getpress Gmbh",
+    "location": "Berlin",
+    "tags": [
+      "pr",
+      "public relation",
+      "strategie",
+      "presse",
+      "journalismus",
+      "presse pitch",
+      "kommunikation",
+      "b2b",
+      "b2c",
+      "kundenberatung",
+      "account management"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/getpress-gmbh/senior-pr-manager-remote-oder-berlin-278905",
+    "source_date": "1796613184",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-mitarbeiter-qualitatssicherung-glp-bonnigheim-2628-hohenstein",
+    "role": "Mitarbeiter (m/w/d) Qualitätssicherung GLP",
+    "company": "Hohenstein",
+    "location": "Bönnigheim",
+    "tags": [],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/hohenstein/mitarbeiter-qualitatssicherung-glp-bonnigheim-2628",
+    "source_date": "1796613184",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-international-sales-manager-x-software-for-insurances-benelux-uk-nordics-berlin-424354-emilgroup",
+    "role": "International Sales Manager (f/m/d/x) Software for Insurances BeNeLux/UK/Nordics",
+    "company": "Emil Group Gmbh",
+    "location": "Berlin",
+    "tags": [
+      "join"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/emil-group-gmbh/international-sales-manager-x-software-for-insurances-benelux-uk-nordics-berlin-424354",
+    "source_date": "1796613184",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-forward-deployed-engineer-x-berlin-458445-emilgroup",
+    "role": "Forward Deployed Engineer (w/m/d/x)",
+    "company": "Emil Group Gmbh",
+    "location": "Berlin",
+    "tags": [
+      "join"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/emil-group-gmbh/forward-deployed-engineer-x-berlin-458445",
+    "source_date": "1796613184",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-werkstudent-recruiting-hamburg-9032-collana",
+    "role": "Werkstudent (m/w/d) Recruiting",
+    "company": "Collana",
+    "location": "Hamburg",
+    "tags": [
+      "werkstudent",
+      "recruiting",
+      "hr",
+      "talent akquisition",
+      "people & culture",
+      "studentenjob"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/collana/werkstudent-recruiting-hamburg-9032",
+    "source_date": "1796613184",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-tech-lead-product-platform-munchen-82610-impower",
+    "role": "Tech Lead Product Platform",
+    "company": "Impower",
+    "location": "München",
+    "tags": [],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/impower/tech-lead-product-platform-munchen-82610",
+    "source_date": "1796613183",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-tech-lead-munich-munchen-486454-impower",
+    "role": "Tech Lead (m/w/d) - Munich",
+    "company": "Impower",
+    "location": "München",
+    "tags": [],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/impower/tech-lead-munich-munchen-486454",
+    "source_date": "1796613183",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-tech-lead-munich-munchen-443998-impower",
+    "role": "Tech Lead (m/w/d) - Munich",
+    "company": "Impower",
+    "location": "München",
+    "tags": [],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/impower/tech-lead-munich-munchen-443998",
+    "source_date": "1796613183",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-talent-acquisition-manager-munchen-209676-impower",
+    "role": "Talent Acquisition Manager (m/w/d)",
+    "company": "Impower",
+    "location": "München",
+    "tags": [],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/impower/talent-acquisition-manager-munchen-209676",
+    "source_date": "1796613183",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-sales-executive-software-real-estate-100-remote-275063-impower",
+    "role": "Sales Executive - Software Real Estate - 100% Remote",
+    "company": "Impower",
+    "location": "Remote Germany",
+    "tags": [],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/impower/sales-executive-software-real-estate-100-remote-275063",
+    "source_date": "1796613183",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-sales-executive-software-immobilienverwaltung-100-remote-434501-impower",
+    "role": "Sales Executive - Software Immobilienverwaltung - 100% Remote",
+    "company": "Impower",
+    "location": "Remote Germany",
+    "tags": [],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/impower/sales-executive-software-immobilienverwaltung-100-remote-434501",
+    "source_date": "1796613183",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-head-of-product-munchen-128902-impower",
+    "role": "Head of Product (m/f/d)",
+    "company": "Impower",
+    "location": "München",
+    "tags": [],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/impower/head-of-product-munchen-128902",
+    "source_date": "1796613183",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-solutions-architect-german-speaking-berlin-377917-cloover",
+    "role": "Solutions Architect (German-speaking)",
+    "company": "Cloover",
+    "location": "Berlin",
+    "tags": [
+      "start-up",
+      "renewables",
+      "iplementation",
+      "api"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cloover/solutions-architect-german-speaking-berlin-377917",
+    "source_date": "1796613183",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-software-engineer-energy-berlin-457407-cloover",
+    "role": "Senior Software Engineer - Energy",
+    "company": "Cloover",
+    "location": "Berlin",
+    "tags": [],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cloover/senior-software-engineer-energy-berlin-457407",
+    "source_date": "1796613183",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-quant-trader-power-flexibility-berlin-385256-cloover",
+    "role": "Senior Quant Trader – Power & Flexibility",
+    "company": "Cloover",
+    "location": "Berlin",
+    "tags": [],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cloover/senior-quant-trader-power-flexibility-berlin-385256",
+    "source_date": "1796613183",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-growth-marketing-manager-ai-berlin-482712-cloover",
+    "role": "(Senior) Growth Marketing Manager – AI",
+    "company": "Cloover",
+    "location": "Berlin",
+    "tags": [
+      "growth marketing"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cloover/senior-growth-marketing-manager-ai-berlin-482712",
+    "source_date": "1796613183",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-ux-ui-designer-e-commerce-hamburg-175315-pammys™(d",
+    "role": "Senior UX/UI Designer – E-Commerce (m/f/d)",
+    "company": "Pammys™ (dieseo GmbH)",
+    "location": "Hamburg",
+    "tags": [],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/pammys-dieseo-gmbh/senior-ux-ui-designer-e-commerce-hamburg-175315",
+    "source_date": "1796613182",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-werkstudent-community-management-berlin-229133-gocomogmb",
+    "role": "Werkstudent (m/w/d) - Community Management",
+    "company": "gocomo GmbH",
+    "location": "Berlin",
+    "tags": [
+      "social media",
+      "tiktok",
+      "instagram",
+      "community",
+      "channel",
       "marketing"
     ],
     "salary": {
@@ -2149,8 +1391,1014 @@
       "max": null,
       "currency": null
     },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/auto1group/head-of-product-growth-hq-berlin-bergmannstr-214bergmannstr-331931",
-    "source_date": "1796583343",
-    "ingested_at": "2026-12-06T19:52:56.058751+00:00"
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/gocomo-gmbh/werkstudent-community-management-berlin-229133",
+    "source_date": "1796613181",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-social-media-manager-berlin-208722-gocomogmb",
+    "role": "Senior Social Media Manager (m/w/d)",
+    "company": "gocomo GmbH",
+    "location": "Berlin",
+    "tags": [
+      "social media",
+      "paid",
+      "marketing",
+      "social"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/gocomo-gmbh/senior-social-media-manager-berlin-208722",
+    "source_date": "1796613181",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-creator-marketing-manager-berlin-60381-gocomogmb",
+    "role": "Senior Creator Marketing Manager (m/w/d)",
+    "company": "gocomo GmbH",
+    "location": "Berlin",
+    "tags": [
+      "marketing",
+      "influencer",
+      "creator",
+      "tiktok",
+      "instagram",
+      "content",
+      "social",
+      "media",
+      "join"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/gocomo-gmbh/senior-creator-marketing-manager-berlin-60381",
+    "source_date": "1796613181",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-creative-berlin-111682-gocomogmb",
+    "role": "Senior Creative (m/w/d)",
+    "company": "gocomo GmbH",
+    "location": "Berlin",
+    "tags": [
+      "senior creative",
+      "creative",
+      "art director",
+      "social media",
+      "copywriting",
+      "social media marketing"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/gocomo-gmbh/senior-creative-berlin-111682",
+    "source_date": "1796613181",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-account-director-berlin-271126-gocomogmb",
+    "role": "Account Director (m/w/d)",
+    "company": "gocomo GmbH",
+    "location": "Berlin",
+    "tags": [
+      "key account management",
+      "account management",
+      "vertrieb",
+      "neugeschäft",
+      "client services"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/gocomo-gmbh/account-director-berlin-271126",
+    "source_date": "1796613181",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-strategy-manager-berlin-140010-gocomogmb",
+    "role": "(Senior) Strategy Manager (m/w/d)",
+    "company": "gocomo GmbH",
+    "location": "Berlin",
+    "tags": [
+      "analytics",
+      "ownership",
+      "akquisition"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/gocomo-gmbh/senior-strategy-manager-berlin-140010",
+    "source_date": "1796613181",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-influencer-marketing-manager-berlin-78294-gocomogmb",
+    "role": "(Senior) Influencer Marketing Manager (m/w/d)",
+    "company": "gocomo GmbH",
+    "location": "Berlin",
+    "tags": [
+      "creator",
+      "marketing",
+      "tiktok",
+      "influencer",
+      "instagram",
+      "kampagne",
+      "campaign",
+      "content",
+      "social media"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/gocomo-gmbh/senior-influencer-marketing-manager-berlin-78294",
+    "source_date": "1796613181",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-financial-controller-berlin-336860-gocomogmb",
+    "role": "(Senior) Financial Controller (m/w/d)",
+    "company": "gocomo GmbH",
+    "location": "Berlin",
+    "tags": [
+      "controlling",
+      "controller",
+      "finance controller",
+      "senior fp&a analyst",
+      "financial reporting",
+      "fp&a manager",
+      "join"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/gocomo-gmbh/senior-financial-controller-berlin-336860",
+    "source_date": "1796613181",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-digital-strategist-berlin-306611-gocomogmb",
+    "role": "(Senior) Digital Strategist (m/w/d)",
+    "company": "gocomo GmbH",
+    "location": "Berlin",
+    "tags": [
+      "analytics",
+      "ownership",
+      "akquisition"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/gocomo-gmbh/senior-digital-strategist-berlin-306611",
+    "source_date": "1796613181",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-creator-marketing-coordinator-berlin-366226-gocomogmb",
+    "role": "(Senior) Creator Marketing Coordinator (m/w/d)",
+    "company": "gocomo GmbH",
+    "location": "Berlin",
+    "tags": [
+      "marketing",
+      "influencer",
+      "creator",
+      "tiktok",
+      "instagram",
+      "content",
+      "social",
+      "media",
+      "join"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/gocomo-gmbh/senior-creator-marketing-coordinator-berlin-366226",
+    "source_date": "1796613181",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-brand-strategist-berlin-126812-gocomogmb",
+    "role": "(Senior) Brand Strategist (m/w/d)",
+    "company": "gocomo GmbH",
+    "location": "Berlin",
+    "tags": [
+      "analytics",
+      "ownership",
+      "akquisition"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/gocomo-gmbh/senior-brand-strategist-berlin-126812",
+    "source_date": "1796613181",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-devops-engineer-berlin-64469-europeani",
+    "role": "DevOps Engineer (m/w/d)",
+    "company": "European IT Consultancy EITCO GmbH",
+    "location": "Berlin",
+    "tags": [
+      "kubernetes",
+      "microsoft azure",
+      "infrastructure as code (terraform / opentofu)",
+      "linux",
+      "gitops & ci/cd",
+      "cloud automation",
+      "platform engineering",
+      "monitoring & security",
+      "cloud & infrastruktur"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/european-it-consultancy-eitco-gmbh/devops-engineer-berlin-64469",
+    "source_date": "1796613181",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-researcher-postdoc-on-digital-behavioral-data-css-127-koln-495720-gesis–le",
+    "role": "Researcher (Postdoc) on Digital Behavioral Data (CSS-127)",
+    "company": "GESIS – Leibniz-Institut für Sozialwissenschaften",
+    "location": "Köln",
+    "tags": [],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/gesis-leibniz-institut-fur-sozialwissenschaften/researcher-postdoc-on-digital-behavioral-data-css-127-koln-495720",
+    "source_date": "1796613180",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-consultant-customer-engagement-manufacturing-ai-cologne-127528-oniq",
+    "role": "Consultant Customer Engagement – Manufacturing AI (f/m/d)",
+    "company": "Oniq",
+    "location": "Cologne",
+    "tags": [
+      "project management",
+      "consulting",
+      "operational excellence",
+      "lean manufacturing",
+      "stakeholder management",
+      "customer success",
+      "change management",
+      "value selling",
+      "business ai/it transformation"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/oniq/consultant-customer-engagement-manufacturing-ai-cologne-127528",
+    "source_date": "1796613179",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-werkstudentin-marketing-niederlande-munchen-396633-memodogmb",
+    "role": "Werkstudent*in Marketing Niederlande",
+    "company": "Memodo Gmbh",
+    "location": "München",
+    "tags": [
+      "werkstudent",
+      "working student",
+      "niederlande",
+      "marketing",
+      "crm",
+      "e-mail-marketing",
+      "netherlands",
+      "nl",
+      "dutch",
+      "erneuerbare energien",
+      "renewable energies"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/memodo-gmbh/werkstudentin-marketing-niederlande-munchen-396633",
+    "source_date": "1796613179",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-technischer-projektmanager-digitalisierung-transformation-berlin-72948-hirschtec",
+    "role": "(Senior) Technischer Projektmanager (m/w/d) Digitalisierung & Transformation",
+    "company": "Hirschtec",
+    "location": "Berlin",
+    "tags": [
+      "digitalisierung",
+      "m365",
+      "cloud",
+      "pm",
+      "beratung"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/hirschtec/senior-technischer-projektmanager-digitalisierung-transformation-berlin-72948",
+    "source_date": "1796613178",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-werkstudent-marketing-working-student-marketing-hamburg-185248-teliogroup",
+    "role": "Werkstudent Marketing / Working Student Marketing (m/w/d)",
+    "company": "Teliogroup",
+    "location": "Hamburg",
+    "tags": [],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/teliogroup/werkstudent-marketing-working-student-marketing-hamburg-185248",
+    "source_date": "1796613178",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-steuer-prufungsassistenz-steuerberater-als-teamleiter-stuttgart-88161-hws",
+    "role": "Senior Steuer- & Prüfungsassistenz/Steuerberater als Teamleiter (m/w/d) Stuttgart",
+    "company": "Hws",
+    "location": "Stuttgart",
+    "tags": [
+      "steuerberater",
+      "tax manager",
+      "steuern",
+      "teamleiter",
+      "digitalisierung",
+      "ki",
+      "führung",
+      "wirtschaftsprüfung"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/hws/senior-steuer-prufungsassistenz-steuerberater-als-teamleiter-stuttgart-88161",
+    "source_date": "1796613177",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-working-student-software-engineering-learning-experience-all-genders-munich-51170-revel8",
+    "role": "Working Student Software Engineering - Learning Experience (all genders)",
+    "company": "Revel8",
+    "location": "Munich",
+    "tags": [
+      "engineering",
+      "cloud",
+      "software engineering"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/revel8/working-student-software-engineering-learning-experience-all-genders-munich-51170",
+    "source_date": "1796613176",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-talent-acquisition-manager-all-genders-munich-409018-revel8",
+    "role": "Senior Talent Acquisition Manager (all genders)",
+    "company": "Revel8",
+    "location": "Munich",
+    "tags": [
+      "talent acquisition",
+      "ta",
+      "sourcing",
+      "hiring",
+      "recruiting",
+      "employer branding"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/revel8/senior-talent-acquisition-manager-all-genders-munich-409018",
+    "source_date": "1796613176",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-applied-ai-intern-go-to-market-all-genders-munich-412612-revel8",
+    "role": "Applied AI Intern – Go-to-Market (all genders)",
+    "company": "Revel8",
+    "location": "Munich",
+    "tags": [
+      "applied ai",
+      "internship",
+      "go-to-market",
+      "gtm",
+      "automation",
+      "claude code",
+      "hubspot",
+      "munich",
+      "cybersecurity"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/revel8/applied-ai-intern-go-to-market-all-genders-munich-412612",
+    "source_date": "1796613176",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-account-executive-benelux-all-genders-munich-166793-revel8",
+    "role": "Account Executive - Benelux (all genders)",
+    "company": "Revel8",
+    "location": "Munich",
+    "tags": [
+      "international sales",
+      "sales",
+      "business development",
+      "hubspot",
+      "pipeline",
+      "pipegen"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/revel8/account-executive-benelux-all-genders-munich-166793",
+    "source_date": "1796613176",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-junior-account-executive-dach-munich-318610-revel8",
+    "role": "(Junior) Account Executive - DACH",
+    "company": "Revel8",
+    "location": "Munich",
+    "tags": [
+      "growth",
+      "sales",
+      "pipeline",
+      "account executive"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/revel8/junior-account-executive-dach-munich-318610",
+    "source_date": "1796613176",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-teamlead-seo-geo-koln-27798-friendvent",
+    "role": "Teamlead SEO/GEO (m/w/d)",
+    "company": "Friendventure",
+    "location": "Köln",
+    "tags": [
+      "seo",
+      "geo"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/friendventure/teamlead-seo-geo-koln-27798",
+    "source_date": "1796613176",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-working-student-customer-experience-growth-berlin-319842-1komma5gra",
+    "role": "Working Student Customer Experience & Growth (m/f/d)",
+    "company": "1Komma5Grad",
+    "location": "Berlin",
+    "tags": [],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/1komma5grad/working-student-customer-experience-growth-berlin-319842",
+    "source_date": "1796613176",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-strategic-procurement-manager-technischer-experte-batterie-leistungselektronik-berlin-15412-1komma5gra",
+    "role": "Senior Strategic Procurement Manager / Technischer Experte Batterie & Leistungselektronik (m/w/d)",
+    "company": "1Komma5Grad",
+    "location": "Berlin",
+    "tags": [
+      "einkauf",
+      "purchasing",
+      "it",
+      "software",
+      "category manager",
+      "logistik"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/1komma5grad/senior-strategic-procurement-manager-technischer-experte-batterie-leistungselektronik-berlin-15412",
+    "source_date": "1796613176",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-strategic-procurement-manager-technical-expert-battery-power-electronics-berlin-94503-1komma5gra",
+    "role": "Senior Strategic Procurement Manager / Technical Expert Battery & Power Electronics (m/f/d)",
+    "company": "1Komma5Grad",
+    "location": "Berlin",
+    "tags": [
+      "einkauf",
+      "purchasing",
+      "it",
+      "software",
+      "category manager",
+      "logistik"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/1komma5grad/senior-strategic-procurement-manager-technical-expert-battery-power-electronics-berlin-94503",
+    "source_date": "1796613176",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-strategic-procurement-manager-experte-warmepumpe-klimaanlage-hvac-berlin-322134-1komma5gra",
+    "role": "Senior Strategic Procurement Manager / Experte Wärmepumpe / Klimaanlage / HVAC (m/w/d)",
+    "company": "1Komma5Grad",
+    "location": "Berlin",
+    "tags": [
+      "einkauf",
+      "purchasing",
+      "it",
+      "software",
+      "category manager",
+      "logistik"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/1komma5grad/senior-strategic-procurement-manager-experte-warmepumpe-klimaanlage-hvac-berlin-322134",
+    "source_date": "1796613176",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-strategic-procurement-manager-expert-heat-pumps-air-conditioning-hvac-berlin-338448-1komma5gra",
+    "role": "Senior Strategic Procurement Manager / Expert Heat Pumps / Air Conditioning / HVAC (m/f/d)",
+    "company": "1Komma5Grad",
+    "location": "Berlin",
+    "tags": [
+      "einkauf",
+      "purchasing",
+      "it",
+      "software",
+      "category manager",
+      "logistik"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/1komma5grad/senior-strategic-procurement-manager-expert-heat-pumps-air-conditioning-hvac-berlin-338448",
+    "source_date": "1796613176",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-praktikantin-business-development-ceo-office-berlin-351008-1komma5gra",
+    "role": "Praktikant:in Business Development (m/w/d) - CEO Office",
+    "company": "1Komma5Grad",
+    "location": "Berlin",
+    "tags": [
+      "join",
+      "werkstudent",
+      "studentenjobs",
+      "busdev",
+      "ceo office",
+      "business development",
+      "strategie"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/1komma5grad/praktikantin-business-development-ceo-office-berlin-351008",
+    "source_date": "1796613175",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-praktikantin-business-development-ceo-office-hamburg-386706-1komma5gra",
+    "role": "Praktikant:in Business Development (m/w/d) - CEO Office",
+    "company": "1Komma5Grad",
+    "location": "Hamburg",
+    "tags": [
+      "join",
+      "werkstudent",
+      "studentenjobs",
+      "busdev",
+      "ceo office",
+      "business development",
+      "strategie"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/1komma5grad/praktikantin-business-development-ceo-office-hamburg-386706",
+    "source_date": "1796613175",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-managing-director-sales-marketing-1komma5-dusseldorf-114838-1komma5gra",
+    "role": "Managing Director Sales & Marketing (m/w/d) - 1KOMMA5° Düsseldorf",
+    "company": "1Komma5Grad",
+    "location": "Düsseldorf",
+    "tags": [
+      "operations",
+      "leitung",
+      "regionalleitung",
+      "handwerk",
+      "strategie",
+      "kpis",
+      "nordrhein-westfalen",
+      "nrw"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/1komma5grad/managing-director-sales-marketing-1komma5-dusseldorf-114838",
+    "source_date": "1796613175",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-graduate-program-operations-12-monate-hamburg-268320-1komma5gra",
+    "role": "Graduate Program Operations - 12 Monate (m/w/d)",
+    "company": "1Komma5Grad",
+    "location": "Hamburg",
+    "tags": [
+      "join"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/1komma5grad/graduate-program-operations-12-monate-hamburg-268320",
+    "source_date": "1796613175",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-data-bi-analyst-operations-hamburg-396672-1komma5gra",
+    "role": "Data / BI Analyst - Operations (m/w/d)",
+    "company": "1Komma5Grad",
+    "location": "Hamburg",
+    "tags": [
+      "data"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/1komma5grad/data-bi-analyst-operations-hamburg-396672",
+    "source_date": "1796613175",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-werkstudentin-growth-sales-marketing-berlin-499633-meinunterr",
+    "role": "Werkstudent:in Growth – Sales & Marketing (w/m/x)",
+    "company": "Meinunterricht",
+    "location": "Berlin",
+    "tags": [],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/meinunterricht/werkstudentin-growth-sales-marketing-berlin-499633",
+    "source_date": "1796613175",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-remote-werkstudent-im-collections-dusseldorf-411999-auxmoneyg",
+    "role": "Werkstudent im Collections (m/w/d)",
+    "company": "Auxmoney Gmbh",
+    "location": "Düsseldorf",
+    "tags": [
+      "werkstudent",
+      "student",
+      "nebenjob",
+      "job",
+      "teilzeit",
+      "minijob",
+      "telefonie",
+      "homeoffice",
+      "remote",
+      "deutschland",
+      "kundenservice"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/auxmoney-gmbh/remote-werkstudent-im-collections-dusseldorf-411999",
+    "source_date": "1796613175",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-project-delivery-manager-sap-hamburg-59264-implicogm",
+    "role": "Senior Project & Delivery Manager - SAP (m/w/d)",
+    "company": "Implico Gmbh",
+    "location": "Hamburg",
+    "tags": [
+      "project management",
+      "sap",
+      "delivery"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/implico-gmbh/senior-project-delivery-manager-sap-hamburg-59264",
+    "source_date": "1796613174",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-product-security-engineering-lead-hamburg-478366-implicogm",
+    "role": "Product Security & Engineering Lead (m/w/d)",
+    "company": "Implico Gmbh",
+    "location": "Hamburg",
+    "tags": [
+      "product security",
+      "application security",
+      "security engineering",
+      "cloud security",
+      "security architecture",
+      "devsecops",
+      "ssdlc",
+      "security by design",
+      "pci dss",
+      "threat modeling",
+      "vulnerability management",
+      "azure",
+      "aws",
+      "kubernetes",
+      "owasp"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/implico-gmbh/product-security-engineering-lead-hamburg-478366",
+    "source_date": "1796613174",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-product-security-engineering-lead-hamburg-260364-implicogm",
+    "role": "Product Security & Engineering Lead (m/f/d)",
+    "company": "Implico Gmbh",
+    "location": "Hamburg",
+    "tags": [
+      "product security",
+      "application security",
+      "security engineering",
+      "cloud security",
+      "security architecture",
+      "devsecops",
+      "ssdlc",
+      "security by design",
+      "pci dss",
+      "threat modeling",
+      "vulnerability management",
+      "azure",
+      "aws",
+      "kubernetes",
+      "owasp"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/implico-gmbh/product-security-engineering-lead-hamburg-260364",
+    "source_date": "1796613174",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-field-service-engineer-germany-249798-nexgenws",
+    "role": "Senior Field Service Engineer",
+    "company": "Nexgenws",
+    "location": "Germany",
+    "tags": [
+      "customer support",
+      "field service"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/nexgenws/senior-field-service-engineer-germany-249798",
+    "source_date": "1796613174",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-devops-engineer-berlin-hybrid-235886-rapiddata",
+    "role": "DevOps Engineer (m/f/d)",
+    "company": "Rapid Data",
+    "location": "Berlin Hybrid",
+    "tags": [
+      "devops",
+      "devops engineer"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/rapid-data/devops-engineer-berlin-hybrid-235886",
+    "source_date": "1796613174",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-remote-account-executive-m-wd-298987-rapiddata",
+    "role": "Account Executive (m/wd)",
+    "company": "Rapid Data",
+    "location": "Remote Germany - Schleswig-Holstein",
+    "tags": [],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/rapid-data/remote-account-executive-m-wd-298987",
+    "source_date": "1796613174",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-commercial-lawyer-munich-300947-ailylabs",
+    "role": "Senior Commercial Lawyer",
+    "company": "Aily Labs",
+    "location": "Munich",
+    "tags": [],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/aily-labs/senior-commercial-lawyer-munich-300947",
+    "source_date": "1796613174",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-ai-full-stack-engineer-berlin-480896-merantixm",
+    "role": "AI Full Stack Engineer (m/w/d)",
+    "company": "Merantix Momentum",
+    "location": "Berlin",
+    "tags": [
+      "ai full stack engineer",
+      "full stack",
+      "ai"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/merantix-momentum/ai-full-stack-engineer-berlin-480896",
+    "source_date": "1796613173",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-werkstudent-im-bereich-trassierung-gleisgeometrie-bahn-berlin-479016-pbvi",
+    "role": "Werkstudent (m/w/d) im Bereich Trassierung & Gleisgeometrie Bahn",
+    "company": "Pbvi",
+    "location": "Berlin",
+    "tags": [
+      "bahn",
+      "cad",
+      "card1",
+      "werkstudierende",
+      "trassierung",
+      "vermessung",
+      "geodäsie",
+      "bauingenieurwesen",
+      "provi",
+      "infrastruktur"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/pbvi/werkstudent-im-bereich-trassierung-gleisgeometrie-bahn-berlin-479016",
+    "source_date": "1796613173",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-werkstudent-bauuberwachung-bahn-berlin-101521-pbvi",
+    "role": "Werkstudent (m/w/d) Bauüberwachung Bahn",
+    "company": "Pbvi",
+    "location": "Berlin",
+    "tags": [],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/pbvi/werkstudent-bauuberwachung-bahn-berlin-101521",
+    "source_date": "1796613173",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-umweltplaner-schwerpunkt-grossprojekte-option-auf-teamfuhrung-berlin-483105-pbvi",
+    "role": "Senior Umweltplaner (m/w/d) – Schwerpunkt Großprojekte & Option auf Teamführung",
+    "company": "Pbvi",
+    "location": "Berlin",
+    "tags": [
+      "umwelt",
+      "planer",
+      "umweltplaner",
+      "ingenieur"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/pbvi/senior-umweltplaner-schwerpunkt-grossprojekte-option-auf-teamfuhrung-berlin-483105",
+    "source_date": "1796613173",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
+  },
+  {
+    "id": "arbeitnow-stellvertretung-director-people-organisation-academia-holding-l-landwehrstrasse-2-80336-munchen-348754-academiah",
+    "role": "Stellvertretung Director People & Organisation (m/w/d)",
+    "company": "Academia Holding Gmbh",
+    "location": "Academia Holding l Landwehrstraße 2, 80336 München",
+    "tags": [
+      "stellvertretung",
+      "director",
+      "people",
+      "organisation",
+      "hr",
+      "people business partner",
+      "elternzeitvertretung",
+      "hr business partner",
+      "holding",
+      "gruppe",
+      "gesundheitswesen",
+      "hr-projekte",
+      "entgelttransparenz",
+      "richtlinien",
+      "reportings",
+      "externe partner",
+      "steuerung",
+      "mvz-begleitung"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/academia-holding-gmbh/stellvertretung-director-people-organisation-academia-holding-l-landwehrstrasse-2-80336-munchen-348754",
+    "source_date": "1796613172",
+    "ingested_at": "2026-12-07T06:20:56.510258+00:00"
   }
 ]
