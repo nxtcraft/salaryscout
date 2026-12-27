@@ -17,7 +17,7 @@
     },
     "apply_url": "https://remote.com/careers",
     "source_date": "2024-10-09",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-frontend-linear",
@@ -36,7 +36,7 @@
     },
     "apply_url": "https://linear.app/careers",
     "source_date": "2024-10-08",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-react-shopify",
@@ -56,7 +56,7 @@
     },
     "apply_url": "https://shopify.com/careers",
     "source_date": "2024-10-07",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-data-airbnb",
@@ -76,7 +76,7 @@
     },
     "apply_url": "https://careers.airbnb.com",
     "source_date": "2024-10-06",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-backend-stripe",
@@ -96,7 +96,7 @@
     },
     "apply_url": "https://stripe.com/jobs",
     "source_date": "2024-10-05",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-eng-ramp",
@@ -116,7 +116,7 @@
     },
     "apply_url": "https://ramp.com/careers",
     "source_date": "2024-10-04",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-sre-datadog",
@@ -136,7 +136,7 @@
     },
     "apply_url": "https://datadoghq.com/careers",
     "source_date": "2024-10-03",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-backend-cloudflare",
@@ -156,7 +156,7 @@
     },
     "apply_url": "https://cloudflare.com/careers",
     "source_date": "2024-10-02",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-ml-eng-anthropic",
@@ -176,7 +176,7 @@
     },
     "apply_url": "https://anthropic.com/careers",
     "source_date": "2024-10-01",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-ai-researcher-openai",
@@ -196,7 +196,7 @@
     },
     "apply_url": "https://openai.com/careers",
     "source_date": "2024-10-01",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-security-wiz",
@@ -216,7 +216,7 @@
     },
     "apply_url": "https://wiz.io/careers",
     "source_date": "2024-10-01",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-go-tailscale",
@@ -236,7 +236,7 @@
     },
     "apply_url": "https://tailscale.com/careers",
     "source_date": "2024-09-30",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-eng-zapier",
@@ -256,7 +256,7 @@
     },
     "apply_url": "https://zapier.com/jobs",
     "source_date": "2024-09-29",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-data-databricks",
@@ -276,7 +276,7 @@
     },
     "apply_url": "https://databricks.com/company/careers",
     "source_date": "2024-09-28",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-eng-brex",
@@ -296,7 +296,7 @@
     },
     "apply_url": "https://brex.com/careers",
     "source_date": "2024-09-26",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-eng-gitlab",
@@ -316,7 +316,7 @@
     },
     "apply_url": "https://about.gitlab.com/jobs",
     "source_date": "2024-09-25",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-eng-duolingo",
@@ -336,7 +336,7 @@
     },
     "apply_url": "https://duolingo.com/careers",
     "source_date": "2024-09-23",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-devops-github",
@@ -356,7 +356,7 @@
     },
     "apply_url": "https://github.com/about/careers",
     "source_date": "2024-09-22",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-ai-eng-cohere",
@@ -376,7 +376,7 @@
     },
     "apply_url": "https://cohere.com/careers",
     "source_date": "2024-09-20",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-mid-automattic",
@@ -396,7 +396,7 @@
     },
     "apply_url": "https://automattic.com/work-with-us",
     "source_date": "2024-09-19",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-eng-hashicorp",
@@ -416,7 +416,7 @@
     },
     "apply_url": "https://hashicorp.com/jobs",
     "source_date": "2024-09-18",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-python-posthog",
@@ -436,7 +436,7 @@
     },
     "apply_url": "https://posthog.com/careers",
     "source_date": "2024-09-17",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-ml-engineer-mistral",
@@ -456,7 +456,7 @@
     },
     "apply_url": "https://mistral.ai/careers",
     "source_date": "2024-09-15",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-security-crowdstrike",
@@ -476,7 +476,7 @@
     },
     "apply_url": "https://crowdstrike.com/careers",
     "source_date": "2024-09-15",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-support-fly",
@@ -496,7 +496,7 @@
     },
     "apply_url": "https://fly.io/jobs",
     "source_date": "2024-09-14",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-fullstack-notion",
@@ -516,7 +516,7 @@
     },
     "apply_url": "https://notion.so/careers",
     "source_date": "2024-09-12",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-rust-1password",
@@ -535,7 +535,7 @@
     },
     "apply_url": "https://1password.com/careers",
     "source_date": "2024-09-11",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-platform-vercel",
@@ -555,7 +555,7 @@
     },
     "apply_url": "https://vercel.com/careers",
     "source_date": "2024-09-10",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-design-canva",
@@ -575,7 +575,7 @@
     },
     "apply_url": "https://canva.com/careers",
     "source_date": "2024-09-09",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-qa-checkly",
@@ -595,7 +595,7 @@
     },
     "apply_url": "https://checklyhq.com/careers",
     "source_date": "2024-09-07",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-frontend-figma",
@@ -615,7 +615,7 @@
     },
     "apply_url": "https://figma.com/careers",
     "source_date": "2024-09-05",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-mobile-buffer",
@@ -635,7 +635,7 @@
     },
     "apply_url": "https://buffer.com/journey",
     "source_date": "2024-09-03",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-sre-pagerduty",
@@ -655,7 +655,7 @@
     },
     "apply_url": "https://pagerduty.com/careers",
     "source_date": "2024-09-01",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-eng-planetscale",
@@ -675,7 +675,7 @@
     },
     "apply_url": "https://planetscale.com/careers",
     "source_date": "2024-08-30",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-cloud-gruntwork",
@@ -695,7 +695,7 @@
     },
     "apply_url": "https://gruntwork.io/careers",
     "source_date": "2024-08-28",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-product-loom",
@@ -715,7 +715,7 @@
     },
     "apply_url": "https://loom.com/careers",
     "source_date": "2024-08-25",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-data-dbt",
@@ -735,7 +735,7 @@
     },
     "apply_url": "https://getdbt.com/careers",
     "source_date": "2024-08-20",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-eng-beehiiv",
@@ -755,7 +755,7 @@
     },
     "apply_url": "https://beehiiv.com/careers",
     "source_date": "2024-08-19",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-python-fastly",
@@ -775,7 +775,7 @@
     },
     "apply_url": "https://fastly.com/about/careers",
     "source_date": "2024-08-15",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
   },
   {
     "id": "seed-eng-health-olive",
@@ -795,7 +795,286 @@
     },
     "apply_url": "https://oliveai.com/careers",
     "source_date": "2024-08-12",
-    "ingested_at": "2026-12-26T17:20:39.950606+00:00"
+    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+  },
+  {
+    "id": "arbeitnow-remote-senior-data-scientist-research-eu-uk-berlin-244525-makersite",
+    "role": "Senior Data Scientist - Research EU/UK (m/f/x)",
+    "company": "Makersite GmbH",
+    "location": "Remote job",
+    "tags": [
+      "technology",
+      "remote"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-244525",
+    "source_date": "1798332706",
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-cloud-developer-bonn-226571-virtual7g",
+    "role": "Senior Cloud Developer (m/w/d)",
+    "company": "virtual7 GmbH",
+    "location": "Bonn, Nordrhein-Westfalen, Deutschland",
+    "tags": [
+      "customer cluster defense & public security"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-cloud-developer-bonn-226571",
+    "source_date": "1798332704",
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+  },
+  {
+    "id": "arbeitnow-remote-senior-network-engineer-bonn-313227-virtual7g",
+    "role": "Senior Network Engineer (m/w/d)",
+    "company": "virtual7 GmbH",
+    "location": "Homeoffice",
+    "tags": [
+      "customer cluster defense & public security",
+      "remote"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-network-engineer-bonn-313227",
+    "source_date": "1798332704",
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+  },
+  {
+    "id": "arbeitnow-remote-cloud-platform-engineer-betrieb-bonn-395908-virtual7g",
+    "role": "Cloud Platform Engineer - Betrieb (m/w/d)",
+    "company": "virtual7 GmbH",
+    "location": "Homeoffice",
+    "tags": [
+      "customer cluster defense & public security",
+      "remote"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-platform-engineer-betrieb-bonn-395908",
+    "source_date": "1798332704",
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+  },
+  {
+    "id": "arbeitnow-remote-senior-cloud-software-engineer-bonn-115614-virtual7g",
+    "role": "Senior Cloud Software Engineer (m/w/d)",
+    "company": "virtual7 GmbH",
+    "location": "Homeoffice",
+    "tags": [
+      "customer cluster defense & public security",
+      "remote"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-115614",
+    "source_date": "1798332704",
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+  },
+  {
+    "id": "arbeitnow-product-lead-adtech-berlin-381241-almedia",
+    "role": "Product Lead - Adtech",
+    "company": "Almedia",
+    "location": "Berlin",
+    "tags": [
+      "product"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/almedia/product-lead-adtech-berlin-381241",
+    "source_date": "1798332012",
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+  },
+  {
+    "id": "arbeitnow-mitarbeiter-prozess-und-qualitatsmanagement-essen-112123-flc-group",
+    "role": "Mitarbeiter Prozess- und Qualitätsmanagement (m/w/d)",
+    "company": "FLC-GROUP",
+    "location": "Essen",
+    "tags": [
+      "quality management"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/flc-group/mitarbeiter-prozess-und-qualitatsmanagement-essen-112123",
+    "source_date": "1798329642",
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+  },
+  {
+    "id": "arbeitnow-people-ops-intern-berlin-429320-taktile",
+    "role": "People Ops Intern",
+    "company": "Taktile",
+    "location": "Berlin Office",
+    "tags": [
+      "people"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/taktile/people-ops-intern-berlin-429320",
+    "source_date": "1798321222",
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+  },
+  {
+    "id": "arbeitnow-remote-software-engineer-operations-research-212898-circuithub",
+    "role": "Software Engineer, Operations Research",
+    "company": "Circuithub",
+    "location": "Remote",
+    "tags": [
+      "software engineering"
+    ],
+    "salary": {
+      "min": 125000,
+      "max": 250000,
+      "currency": "USD"
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-operations-research-212898",
+    "source_date": "1798321212",
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+  },
+  {
+    "id": "arbeitnow-creative-strategist-producer-berlin-475364-praxipal",
+    "role": "Creative Strategist & Producer (m/f/d)",
+    "company": "praxipal",
+    "location": "Berlin",
+    "tags": [
+      "go-to-market"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/praxipal/creative-strategist-producer-berlin-475364",
+    "source_date": "1798321212",
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+  },
+  {
+    "id": "arbeitnow-first-line-manager-all-genders-munich-338661-lio",
+    "role": "First Line Manager (all genders)",
+    "company": "Lio",
+    "location": "Munich Office",
+    "tags": [
+      "go-to-market"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/lio/first-line-manager-all-genders-munich-338661",
+    "source_date": "1798310412",
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+  },
+  {
+    "id": "arbeitnow-director-sales-all-genders-munich-59322-lio",
+    "role": "Director Sales (all genders)",
+    "company": "Lio",
+    "location": "Munich Office",
+    "tags": [
+      "go-to-market"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/lio/director-sales-all-genders-munich-59322",
+    "source_date": "1798310412",
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+  },
+  {
+    "id": "arbeitnow-ai-automation-lead-berlin-32766-lemonmark",
+    "role": "AI & Automation Lead (f/m/x)",
+    "company": "Lemon Markets",
+    "location": "Berlin (Hybrid)",
+    "tags": [
+      "engineering"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/lemon-markets/ai-automation-lead-berlin-32766",
+    "source_date": "1798310411",
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+  },
+  {
+    "id": "arbeitnow-unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-39379-thextonar",
+    "role": "Unternehmensberater / Geschäftsführender Partner / CEO (m/w/d) Mittelstand",
+    "company": "thexton armstrong",
+    "location": "Berlin",
+    "tags": [
+      "remote",
+      "business consulting"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/thexton-armstrong/unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-39379",
+    "source_date": "1798304440",
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+  },
+  {
+    "id": "arbeitnow-unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-401040-thextonar",
+    "role": "Unternehmensberater / Geschäftsführender Partner / CEO (m/w/d) Mittelstand",
+    "company": "thexton armstrong",
+    "location": "Berlin",
+    "tags": [
+      "remote",
+      "business consulting"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/thexton-armstrong/unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-401040",
+    "source_date": "1798304440",
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+  },
+  {
+    "id": "arbeitnow-unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-337186-thextonar",
+    "role": "Unternehmensberater / Geschäftsführender Partner / CEO (m/w/d) Mittelstand",
+    "company": "thexton armstrong",
+    "location": "Berlin",
+    "tags": [
+      "remote",
+      "business consulting"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/thexton-armstrong/unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-337186",
+    "source_date": "1798304440",
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-founding-account-executive-dach-germany-406305-condukt",
@@ -812,7 +1091,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/condukt/founding-account-executive-dach-germany-406305",
     "source_date": "1798299612",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-medizinische-fachangestellte-bochum-dahlhausen-493524-praxiseins",
@@ -829,7 +1108,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/praxiseins/medizinische-fachangestellte-bochum-dahlhausen-493524",
     "source_date": "1798299612",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-remote-senior-ma-associate-berlin-320906-arsipagmb",
@@ -847,7 +1126,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/remote-senior-ma-associate-berlin-320906",
     "source_date": "1798299086",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-spezialist-in-der-qualifizierung-und-softwarevalidierung-mensch-landkreis-bergstrasse-25917-lammhrgm",
@@ -864,7 +1143,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/lamm-hr-gmbh/spezialist-in-der-qualifizierung-und-softwarevalidierung-mensch-landkreis-bergstrasse-25917",
     "source_date": "1798299085",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-executive-assistant-business-operations-manager-munich-119952-nanacomko",
@@ -881,24 +1160,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/nanacom-kommunikationskollektiv-gmbh/executive-assistant-business-operations-manager-munich-119952",
     "source_date": "1798299055",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
-  },
-  {
-    "id": "arbeitnow-mitarbeiter-qualitatssicherung-natural-ingredients-nutrition-munich-394800-gfic",
-    "role": "Mitarbeiter Qualitätssicherung (m/w/d) – Natural Ingredients & Nutrition",
-    "company": "GFIC",
-    "location": "Munich",
-    "tags": [
-      "quality management"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/gfic/mitarbeiter-qualitatssicherung-natural-ingredients-nutrition-munich-394800",
-    "source_date": "1798299054",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-senior-artist-manager-influencer-manager-berlin-411244-lionflence",
@@ -915,7 +1177,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-berlin-411244",
     "source_date": "1798293654",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-artist-manager-influencer-manager-berlin-157597-lionflence",
@@ -932,7 +1194,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-berlin-157597",
     "source_date": "1798293654",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-junior-artist-manager-influencer-manager-berlin-109640-lionflence",
@@ -949,7 +1211,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-berlin-109640",
     "source_date": "1798293654",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-artist-manager-influencer-manager-mulheim-148409-lionflence",
@@ -966,7 +1228,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-mulheim-148409",
     "source_date": "1798293653",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-senior-artist-manager-influencer-manager-mulheim-383242-lionflence",
@@ -983,7 +1245,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-mulheim-383242",
     "source_date": "1798293653",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-junior-artist-manager-influencer-manager-mulheim-307527-lionflence",
@@ -1000,7 +1262,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-mulheim-307527",
     "source_date": "1798293653",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-strategic-partner-manager-berlin-354288-priorlabs",
@@ -1017,7 +1279,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/prior-labs/strategic-partner-manager-berlin-354288",
     "source_date": "1798288813",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-teamleiter-fulfillment-garching-bei-munchen-439725-rohlik",
@@ -1034,7 +1296,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/rohlik/teamleiter-fulfillment-garching-bei-munchen-439725",
     "source_date": "1798288812",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-intern-machine-learning-12-months-gilching-262891-quantum-sy",
@@ -1051,7 +1313,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/intern-machine-learning-12-months-gilching-262891",
     "source_date": "1798288294",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-senior-community-manager-fur-redakteure-journalisten-regensburg-445147-cipsoftgm",
@@ -1068,7 +1330,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/cipsoft-gmbh/senior-community-manager-fur-redakteure-journalisten-regensburg-445147",
     "source_date": "1798288291",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-remote-senior-project-manager-intralogistics-and-robotics-337041-nomagic",
@@ -1085,7 +1347,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/nomagic/remote-senior-project-manager-intralogistics-and-robotics-337041",
     "source_date": "1798286847",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-senior-project-manager-intralogistics-and-robotics-dortmund-73815-nomagic",
@@ -1102,7 +1364,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/nomagic/senior-project-manager-intralogistics-and-robotics-dortmund-73815",
     "source_date": "1798286847",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-regional-sales-director-eastern-europe-germany-83556-jetsupport",
@@ -1119,7 +1381,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/jetsupport/regional-sales-director-eastern-europe-germany-83556",
     "source_date": "1798286846",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-head-of-capital-formation-platform-community-berlin-171230-p3a",
@@ -1137,7 +1399,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/p3a/head-of-capital-formation-platform-community-berlin-171230",
     "source_date": "1798282861",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-strategy-operations-germany-berlin-431310-pennylane",
@@ -1154,7 +1416,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/pennylane-de/strategy-operations-germany-berlin-431310",
     "source_date": "1798278012",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-senior-people-partner-all-genders-berlin-63056-distribusi",
@@ -1171,7 +1433,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/senior-people-partner-all-genders-berlin-63056",
     "source_date": "1798277493",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-praktikantin-brand-product-marketing-berlin-200038-ampereclou",
@@ -1188,7 +1450,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/amperecloud-gmbh/praktikantin-brand-product-marketing-berlin-200038",
     "source_date": "1798277493",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-supply-chain-co-founder-head-of-product-100-remote-duisburg-364622-ewor",
@@ -1205,7 +1467,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/ewor/supply-chain-co-founder-head-of-product-100-remote-duisburg-364622",
     "source_date": "1798268123",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-mobility-co-founder-head-of-product-100-remote-stuttgart-256153-ewor",
@@ -1222,7 +1484,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/ewor/mobility-co-founder-head-of-product-100-remote-stuttgart-256153",
     "source_date": "1798268123",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-industry-40-co-founder-head-of-engineering-100-remote-chemnitz-343533-ewor",
@@ -1239,7 +1501,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/ewor/industry-40-co-founder-head-of-engineering-100-remote-chemnitz-343533",
     "source_date": "1798268123",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-industrial-tech-co-founder-head-of-engineering-100-remote-dortmund-57024-ewor",
@@ -1256,7 +1518,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/ewor/industrial-tech-co-founder-head-of-engineering-100-remote-dortmund-57024",
     "source_date": "1798268123",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-strategic-core-account-executive-retail-north-rhine-westphalia-70833-databricks",
@@ -1273,7 +1535,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/databricks/strategic-core-account-executive-retail-north-rhine-westphalia-70833",
     "source_date": "1798268119",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-sr-forward-deployed-engineer-fde-fullstack-munich-459985-databricks",
@@ -1290,7 +1552,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/databricks/sr-forward-deployed-engineer-fde-fullstack-munich-459985",
     "source_date": "1798268119",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-solutions-architect-public-sector-munich-397521-databricks",
@@ -1307,7 +1569,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/databricks/solutions-architect-public-sector-munich-397521",
     "source_date": "1798268118",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-senior-specialist-assurance-and-audit-coordination-berlin-berlin-276552-bitpanda",
@@ -1324,7 +1586,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/bitpanda/senior-specialist-assurance-and-audit-coordination-berlin-berlin-276552",
     "source_date": "1798268118",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-remote-senior-python-backend-engineer-berlin-427375-makersite",
@@ -1342,7 +1604,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-427375",
     "source_date": "1798267929",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-423951-virtual7g",
@@ -1360,7 +1622,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-423951",
     "source_date": "1798267927",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-remote-senior-it-recruiter-karlsruhe-394439-virtual7g",
@@ -1378,7 +1640,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-it-recruiter-karlsruhe-394439",
     "source_date": "1798267927",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-hochschulpraktikant-bei-der-werkfeuerwehr-leverkusen-248351-currentag",
@@ -1395,7 +1657,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/currenta-gruppe/hochschulpraktikant-bei-der-werkfeuerwehr-leverkusen-248351",
     "source_date": "1798267924",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-paid-social-analytics-manager-munchen-161218-everdropg",
@@ -1412,7 +1674,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/everdrop-gmbh/paid-social-analytics-manager-munchen-161218",
     "source_date": "1798267920",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-werkstudentenstelle-praxissemester-digitalisierung-und-prozessmanagement-sigmaringen-379034-schaeferg",
@@ -1429,7 +1691,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/schaefer-gmbh/werkstudentenstelle-praxissemester-digitalisierung-und-prozessmanagement-sigmaringen-379034",
     "source_date": "1798267919",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-werkstudent-projektentwicklung-photovoltaik-berlijn-241189-novarnede",
@@ -1446,7 +1708,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/novar-nederland-bv/werkstudent-projektentwicklung-photovoltaik-berlijn-241189",
     "source_date": "1798267919",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-senior-buchhalter-waiblingen-121240-rotzinger",
@@ -1463,7 +1725,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/rotzinger-group/senior-buchhalter-waiblingen-121240",
     "source_date": "1798267918",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-remote-senior-staff-product-engineer-full-stack-koln-26050-epilotgmb",
@@ -1481,7 +1743,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/epilot-gmbh/remote-senior-staff-product-engineer-full-stack-koln-26050",
     "source_date": "1798267918",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-people-ops-specialist-stuttgart-323111-sereactgm",
@@ -1498,7 +1760,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/people-ops-specialist-stuttgart-323111",
     "source_date": "1798267223",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-director-solutions-stuttgart-5303-sereactgm",
@@ -1515,7 +1777,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/director-solutions-stuttgart-5303",
     "source_date": "1798267223",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-operations-and-workforce-planning-manager-all-genders-berlin-247699-stackfuel",
@@ -1532,7 +1794,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/stackfuel/operations-and-workforce-planning-manager-all-genders-berlin-247699",
     "source_date": "1798267213",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-legal-engineer-manager-germany-263490-harvey",
@@ -1549,7 +1811,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/harvey/legal-engineer-manager-germany-263490",
     "source_date": "1798267212",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-legal-engineer-transactional-or-in-house-germany-351036-harvey",
@@ -1566,7 +1828,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/harvey/legal-engineer-transactional-or-in-house-germany-351036",
     "source_date": "1798267212",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-legal-innovation-partner-munich-404256-harvey",
@@ -1583,7 +1845,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/harvey/legal-innovation-partner-munich-404256",
     "source_date": "1798267212",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-project-manager-data-science-integrations-munich-459438-constructo",
@@ -1600,7 +1862,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/constructor/project-manager-data-science-integrations-munich-459438",
     "source_date": "1798267212",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-software-trainer-minerva-all-genders-berlin-munich-bavaria-467584-skdse",
@@ -1617,7 +1879,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/skdse/software-trainer-minerva-all-genders-berlin-munich-bavaria-467584",
     "source_date": "1798257324",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-senior-radar-signal-processing-engineer-all-genders-munich-bavaria-41843-skdse",
@@ -1634,7 +1896,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-radar-signal-processing-engineer-all-genders-munich-bavaria-41843",
     "source_date": "1798257324",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-recruitment-support-working-student-all-genders-berlin-munich-bavaria-158935-skdse",
@@ -1651,7 +1913,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/skdse/recruitment-support-working-student-all-genders-berlin-munich-bavaria-158935",
     "source_date": "1798257324",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-forward-deployed-engineer-dach-munich-17436-telnyx",
@@ -1668,7 +1930,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/telnyx/forward-deployed-engineer-dach-munich-17436",
     "source_date": "1798257324",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-senior-solutions-consultant-databricks-magdeburg-saxony-anhalt-313944-ultratende",
@@ -1685,7 +1947,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/ultratendency/senior-solutions-consultant-databricks-magdeburg-saxony-anhalt-313944",
     "source_date": "1798257323",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-resident-solutions-architect-databricks-magdeburg-saxony-anhalt-491591-ultratende",
@@ -1702,7 +1964,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/ultratendency/resident-solutions-architect-databricks-magdeburg-saxony-anhalt-491591",
     "source_date": "1798257323",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-senior-social-media-manager-mensch-cologne-446497-wppmedia",
@@ -1719,7 +1981,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/wppmedia/senior-social-media-manager-mensch-cologne-446497",
     "source_date": "1798257322",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-remote-account-executive-commercial-public-accounts-330483-veeamsoftw",
@@ -1737,7 +1999,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/veeamsoftware/remote-account-executive-commercial-public-accounts-330483",
     "source_date": "1798257319",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-technical-product-lead-hamburg-477667-adjoe",
@@ -1754,7 +2016,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/adjoe/technical-product-lead-hamburg-477667",
     "source_date": "1798256422",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-lead-commercial-sales-munich-231388-theexplor",
@@ -1771,7 +2033,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/lead-commercial-sales-munich-231388",
     "source_date": "1798256422",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-enterprise-systems-principal-munich-48689-theexplor",
@@ -1788,7 +2050,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/enterprise-systems-principal-munich-48689",
     "source_date": "1798256422",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-remote-ai-process-forward-deployed-engineer-62163-camunda",
@@ -1805,7 +2067,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-ai-process-forward-deployed-engineer-62163",
     "source_date": "1798256420",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-gtm-engineer-sales-operations-crm-management-berlin-173932-pergolux",
@@ -1822,7 +2084,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/pergolux/gtm-engineer-sales-operations-crm-management-berlin-173932",
     "source_date": "1798256416",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-enterprise-account-executive-public-sector-germany-munich-318963-mistral.ai",
@@ -1839,7 +2101,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/mistralai/enterprise-account-executive-public-sector-germany-munich-318963",
     "source_date": "1798256416",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-head-of-propulsion-battery-system-all-genders-munich-349110-væridion",
@@ -1856,7 +2118,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/vaeridion/head-of-propulsion-battery-system-all-genders-munich-349110",
     "source_date": "1798256415",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-mechanical-systems-engineer-landing-gear-all-genders-munich-409957-væridion",
@@ -1873,7 +2135,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/vaeridion/mechanical-systems-engineer-landing-gear-all-genders-munich-409957",
     "source_date": "1798256415",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-electrical-systems-designer-all-genders-munich-327423-væridion",
@@ -1890,7 +2152,7 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/vaeridion/electrical-systems-designer-all-genders-munich-327423",
     "source_date": "1798256415",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   },
   {
     "id": "arbeitnow-talent-partner-all-genders-munich-184102-væridion",
@@ -1907,261 +2169,6 @@
     },
     "apply_url": "https://www.arbeitnow.com/jobs/companies/vaeridion/talent-partner-all-genders-munich-184102",
     "source_date": "1798256415",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
-  },
-  {
-    "id": "arbeitnow-technical-recruiter-all-genders-munich-398139-væridion",
-    "role": "Technical Recruiter (all genders)",
-    "company": "væridion",
-    "location": "Munich HQ",
-    "tags": [
-      "business"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/vaeridion/technical-recruiter-all-genders-munich-398139",
-    "source_date": "1798256415",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
-  },
-  {
-    "id": "arbeitnow-talent-acquisition-manager-all-genders-munich-234238-væridion",
-    "role": "Talent Acquisition Manager (all genders)",
-    "company": "væridion",
-    "location": "Munich HQ",
-    "tags": [
-      "business"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/vaeridion/talent-acquisition-manager-all-genders-munich-234238",
-    "source_date": "1798256415",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
-  },
-  {
-    "id": "arbeitnow-lead-engineer-gn-at-ai-venture-berlin-476249-atlantic.v",
-    "role": "Lead Engineer (gn) @ AI Venture, Berlin",
-    "company": "atlantic.vc",
-    "location": "Berlin, Berlin, Germany",
-    "tags": [
-      "portfolio company"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/atlanticvc/lead-engineer-gn-at-ai-venture-berlin-476249",
-    "source_date": "1798255897",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
-  },
-  {
-    "id": "arbeitnow-ai-engineer-bochum-227251-sonarsourc",
-    "role": "AI Engineer (f/m/d)",
-    "company": "Sonarsource",
-    "location": "Bochum",
-    "tags": [
-      "code security"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/sonarsource/ai-engineer-bochum-227251",
-    "source_date": "1798254574",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
-  },
-  {
-    "id": "arbeitnow-senior-decision-scientist-pricing-germany-469317-finn",
-    "role": "Senior Decision Scientist - Pricing (m/f/x)",
-    "company": "FINN",
-    "location": "Germany",
-    "tags": [
-      "tech"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/finn/senior-decision-scientist-pricing-germany-469317",
-    "source_date": "1798254571",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
-  },
-  {
-    "id": "arbeitnow-core-account-executive-dach-399283-samsara",
-    "role": "Core Account Executive - DACH",
-    "company": "Samsara",
-    "location": "Remote (Worldwide)",
-    "tags": [
-      "eu sales"
-    ],
-    "salary": {
-      "min": 100000,
-      "max": null,
-      "currency": "USD"
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/samsara/core-account-executive-dach-399283",
-    "source_date": "1798246536",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
-  },
-  {
-    "id": "arbeitnow-head-of-product-sap-berlin-91297-qorelo",
-    "role": "Head of Product – SAP (f/m/d)",
-    "company": "Qorelo",
-    "location": "Berlin",
-    "tags": [
-      "product"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/qorelo/head-of-product-sap-berlin-91297",
-    "source_date": "1798245615",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
-  },
-  {
-    "id": "arbeitnow-founders-associate-growth-munich-office-195277-dataleap",
-    "role": "Founders Associate, Growth (Munich Office)",
-    "company": "Dataleap",
-    "location": "Munich",
-    "tags": [
-      "growth"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/dataleap/founders-associate-growth-munich-office-195277",
-    "source_date": "1798245615",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
-  },
-  {
-    "id": "arbeitnow-praktikum-newsletter-schreiben-medical-writing-content-marketing-asthetische-medizin-berlin-192328-gethr",
-    "role": "Praktikum Newsletter schreiben Medical Writing & Content Marketing – Ästhetische Medizin (m/w/d)",
-    "company": "GETHR",
-    "location": "Berlin",
-    "tags": [
-      "social media manager"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/gethr/praktikum-newsletter-schreiben-medical-writing-content-marketing-asthetische-medizin-berlin-192328",
-    "source_date": "1798237829",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
-  },
-  {
-    "id": "arbeitnow-remote-strategic-pursuits-account-executive-dach-271004-gitlab",
-    "role": "Strategic Pursuits Account Executive, DACH",
-    "company": "gitlab",
-    "location": "Remote",
-    "tags": [
-      "emea - enterprise"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/gitlab/remote-strategic-pursuits-account-executive-dach-271004",
-    "source_date": "1798235730",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
-  },
-  {
-    "id": "arbeitnow-remote-new-business-account-executive-dach-51484-gitlab",
-    "role": "New Business Account Executive - DACH",
-    "company": "gitlab",
-    "location": "Remote",
-    "tags": [
-      "new business - emea"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/gitlab/remote-new-business-account-executive-dach-51484",
-    "source_date": "1798235729",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
-  },
-  {
-    "id": "arbeitnow-manager-forward-deployed-engineering-munich-232777-anthropic",
-    "role": "Manager, Forward Deployed Engineering",
-    "company": "anthropic",
-    "location": "Munich",
-    "tags": [
-      "applied ai"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/anthropic/manager-forward-deployed-engineering-munich-232777",
-    "source_date": "1798235728",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
-  },
-  {
-    "id": "arbeitnow-staff-product-designer-web-foundations-berlin-111629-intercom",
-    "role": "Staff Product Designer, Web Foundations",
-    "company": "intercom",
-    "location": "Berlin",
-    "tags": [
-      "product design"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/intercom/staff-product-designer-web-foundations-berlin-111629",
-    "source_date": "1798235726",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
-  },
-  {
-    "id": "arbeitnow-senior-research-consultant-hamburg-hamburg-207308-appinio",
-    "role": "Senior Research Consultant (m/f/d)",
-    "company": "appinio",
-    "location": "Hamburg, Hamburg",
-    "tags": [
-      "research excellence"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/appinio/senior-research-consultant-hamburg-hamburg-207308",
-    "source_date": "1798235725",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
-  },
-  {
-    "id": "arbeitnow-teamleiter-automation-instandhaltung-falkensee-brandenburg-152231-teampicnic",
-    "role": "Teamleiter (m/w/d) - Automation & Instandhaltung",
-    "company": "Teampicnic",
-    "location": "Falkensee, Brandenburg",
-    "tags": [
-      "operations"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/teampicnic/teamleiter-automation-instandhaltung-falkensee-brandenburg-152231",
-    "source_date": "1798235724",
-    "ingested_at": "2026-12-26T17:20:40.634394+00:00"
+    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
   }
 ]
