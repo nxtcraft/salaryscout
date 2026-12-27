@@ -17,7 +17,7 @@
     },
     "apply_url": "https://remote.com/careers",
     "source_date": "2024-10-09",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-frontend-linear",
@@ -36,7 +36,7 @@
     },
     "apply_url": "https://linear.app/careers",
     "source_date": "2024-10-08",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-react-shopify",
@@ -56,7 +56,7 @@
     },
     "apply_url": "https://shopify.com/careers",
     "source_date": "2024-10-07",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-data-airbnb",
@@ -76,7 +76,7 @@
     },
     "apply_url": "https://careers.airbnb.com",
     "source_date": "2024-10-06",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-backend-stripe",
@@ -96,7 +96,7 @@
     },
     "apply_url": "https://stripe.com/jobs",
     "source_date": "2024-10-05",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-eng-ramp",
@@ -116,7 +116,7 @@
     },
     "apply_url": "https://ramp.com/careers",
     "source_date": "2024-10-04",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-sre-datadog",
@@ -136,7 +136,7 @@
     },
     "apply_url": "https://datadoghq.com/careers",
     "source_date": "2024-10-03",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-backend-cloudflare",
@@ -156,7 +156,7 @@
     },
     "apply_url": "https://cloudflare.com/careers",
     "source_date": "2024-10-02",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-ml-eng-anthropic",
@@ -176,7 +176,7 @@
     },
     "apply_url": "https://anthropic.com/careers",
     "source_date": "2024-10-01",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-ai-researcher-openai",
@@ -196,7 +196,7 @@
     },
     "apply_url": "https://openai.com/careers",
     "source_date": "2024-10-01",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-security-wiz",
@@ -216,7 +216,7 @@
     },
     "apply_url": "https://wiz.io/careers",
     "source_date": "2024-10-01",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-go-tailscale",
@@ -236,7 +236,7 @@
     },
     "apply_url": "https://tailscale.com/careers",
     "source_date": "2024-09-30",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-eng-zapier",
@@ -256,7 +256,7 @@
     },
     "apply_url": "https://zapier.com/jobs",
     "source_date": "2024-09-29",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-data-databricks",
@@ -276,7 +276,7 @@
     },
     "apply_url": "https://databricks.com/company/careers",
     "source_date": "2024-09-28",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-eng-brex",
@@ -296,7 +296,7 @@
     },
     "apply_url": "https://brex.com/careers",
     "source_date": "2024-09-26",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-eng-gitlab",
@@ -316,7 +316,7 @@
     },
     "apply_url": "https://about.gitlab.com/jobs",
     "source_date": "2024-09-25",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-eng-duolingo",
@@ -336,7 +336,7 @@
     },
     "apply_url": "https://duolingo.com/careers",
     "source_date": "2024-09-23",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-devops-github",
@@ -356,7 +356,7 @@
     },
     "apply_url": "https://github.com/about/careers",
     "source_date": "2024-09-22",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-ai-eng-cohere",
@@ -376,7 +376,7 @@
     },
     "apply_url": "https://cohere.com/careers",
     "source_date": "2024-09-20",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-mid-automattic",
@@ -396,7 +396,7 @@
     },
     "apply_url": "https://automattic.com/work-with-us",
     "source_date": "2024-09-19",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-eng-hashicorp",
@@ -416,7 +416,7 @@
     },
     "apply_url": "https://hashicorp.com/jobs",
     "source_date": "2024-09-18",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-python-posthog",
@@ -436,7 +436,7 @@
     },
     "apply_url": "https://posthog.com/careers",
     "source_date": "2024-09-17",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-ml-engineer-mistral",
@@ -456,7 +456,7 @@
     },
     "apply_url": "https://mistral.ai/careers",
     "source_date": "2024-09-15",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-security-crowdstrike",
@@ -476,7 +476,7 @@
     },
     "apply_url": "https://crowdstrike.com/careers",
     "source_date": "2024-09-15",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-support-fly",
@@ -496,7 +496,7 @@
     },
     "apply_url": "https://fly.io/jobs",
     "source_date": "2024-09-14",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-fullstack-notion",
@@ -516,7 +516,7 @@
     },
     "apply_url": "https://notion.so/careers",
     "source_date": "2024-09-12",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-rust-1password",
@@ -535,7 +535,7 @@
     },
     "apply_url": "https://1password.com/careers",
     "source_date": "2024-09-11",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-platform-vercel",
@@ -555,7 +555,7 @@
     },
     "apply_url": "https://vercel.com/careers",
     "source_date": "2024-09-10",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-design-canva",
@@ -575,7 +575,7 @@
     },
     "apply_url": "https://canva.com/careers",
     "source_date": "2024-09-09",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-qa-checkly",
@@ -595,7 +595,7 @@
     },
     "apply_url": "https://checklyhq.com/careers",
     "source_date": "2024-09-07",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-frontend-figma",
@@ -615,7 +615,7 @@
     },
     "apply_url": "https://figma.com/careers",
     "source_date": "2024-09-05",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-mobile-buffer",
@@ -635,7 +635,7 @@
     },
     "apply_url": "https://buffer.com/journey",
     "source_date": "2024-09-03",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-sre-pagerduty",
@@ -655,7 +655,7 @@
     },
     "apply_url": "https://pagerduty.com/careers",
     "source_date": "2024-09-01",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-eng-planetscale",
@@ -675,7 +675,7 @@
     },
     "apply_url": "https://planetscale.com/careers",
     "source_date": "2024-08-30",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-cloud-gruntwork",
@@ -695,7 +695,7 @@
     },
     "apply_url": "https://gruntwork.io/careers",
     "source_date": "2024-08-28",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-product-loom",
@@ -715,7 +715,7 @@
     },
     "apply_url": "https://loom.com/careers",
     "source_date": "2024-08-25",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-data-dbt",
@@ -735,7 +735,7 @@
     },
     "apply_url": "https://getdbt.com/careers",
     "source_date": "2024-08-20",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-eng-beehiiv",
@@ -755,7 +755,7 @@
     },
     "apply_url": "https://beehiiv.com/careers",
     "source_date": "2024-08-19",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-python-fastly",
@@ -775,7 +775,7 @@
     },
     "apply_url": "https://fastly.com/about/careers",
     "source_date": "2024-08-15",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
     "id": "seed-eng-health-olive",
@@ -795,292 +795,98 @@
     },
     "apply_url": "https://oliveai.com/careers",
     "source_date": "2024-08-12",
-    "ingested_at": "2026-12-27T04:26:28.230143+00:00"
+    "ingested_at": "2026-12-27T17:47:55.856492+00:00"
   },
   {
-    "id": "arbeitnow-remote-senior-data-scientist-research-eu-uk-berlin-244525-makersite",
-    "role": "Senior Data Scientist - Research EU/UK (m/f/x)",
-    "company": "Makersite GmbH",
-    "location": "Remote job",
+    "id": "arbeitnow-senior-account-executive-dach-austria-switzerland-250836-daylightse",
+    "role": "Senior Account Executive - DACH",
+    "company": "Daylightsecurity",
+    "location": "Austria, Switzerland",
     "tags": [
-      "technology",
-      "remote"
+      "sales"
     ],
     "salary": {
       "min": null,
       "max": null,
       "currency": null
     },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-data-scientist-research-eu-uk-berlin-244525",
-    "source_date": "1798332706",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/daylightsecurity/senior-account-executive-dach-austria-switzerland-250836",
+    "source_date": "1798386949",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
   },
   {
-    "id": "arbeitnow-senior-cloud-developer-bonn-226571-virtual7g",
-    "role": "Senior Cloud Developer (m/w/d)",
-    "company": "virtual7 GmbH",
-    "location": "Bonn, Nordrhein-Westfalen, Deutschland",
-    "tags": [
-      "customer cluster defense & public security"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/senior-cloud-developer-bonn-226571",
-    "source_date": "1798332704",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-remote-senior-network-engineer-bonn-313227-virtual7g",
-    "role": "Senior Network Engineer (m/w/d)",
-    "company": "virtual7 GmbH",
-    "location": "Homeoffice",
-    "tags": [
-      "customer cluster defense & public security",
-      "remote"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-network-engineer-bonn-313227",
-    "source_date": "1798332704",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-remote-cloud-platform-engineer-betrieb-bonn-395908-virtual7g",
-    "role": "Cloud Platform Engineer - Betrieb (m/w/d)",
-    "company": "virtual7 GmbH",
-    "location": "Homeoffice",
-    "tags": [
-      "customer cluster defense & public security",
-      "remote"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-platform-engineer-betrieb-bonn-395908",
-    "source_date": "1798332704",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-remote-senior-cloud-software-engineer-bonn-115614-virtual7g",
-    "role": "Senior Cloud Software Engineer (m/w/d)",
-    "company": "virtual7 GmbH",
-    "location": "Homeoffice",
-    "tags": [
-      "customer cluster defense & public security",
-      "remote"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-115614",
-    "source_date": "1798332704",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-product-lead-adtech-berlin-381241-almedia",
-    "role": "Product Lead - Adtech",
-    "company": "Almedia",
+    "id": "arbeitnow-senior-software-engineer-storage-virtualization-team-berlin-14979-nebius",
+    "role": "Senior Software Engineer (Storage Virtualization Team)",
+    "company": "Nebius",
     "location": "Berlin",
     "tags": [
-      "product"
+      "backend"
     ],
     "salary": {
       "min": null,
       "max": null,
       "currency": null
     },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/almedia/product-lead-adtech-berlin-381241",
-    "source_date": "1798332012",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/nebius/senior-software-engineer-storage-virtualization-team-berlin-14979",
+    "source_date": "1798386928",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
   },
   {
-    "id": "arbeitnow-mitarbeiter-prozess-und-qualitatsmanagement-essen-112123-flc-group",
-    "role": "Mitarbeiter Prozess- und Qualitätsmanagement (m/w/d)",
-    "company": "FLC-GROUP",
-    "location": "Essen",
-    "tags": [
-      "quality management"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/flc-group/mitarbeiter-prozess-und-qualitatsmanagement-essen-112123",
-    "source_date": "1798329642",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-people-ops-intern-berlin-429320-taktile",
-    "role": "People Ops Intern",
-    "company": "Taktile",
-    "location": "Berlin Office",
-    "tags": [
-      "people"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/taktile/people-ops-intern-berlin-429320",
-    "source_date": "1798321222",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-remote-software-engineer-operations-research-212898-circuithub",
-    "role": "Software Engineer, Operations Research",
-    "company": "Circuithub",
-    "location": "Remote",
-    "tags": [
-      "software engineering"
-    ],
-    "salary": {
-      "min": 125000,
-      "max": 250000,
-      "currency": "USD"
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/circuithub/remote-software-engineer-operations-research-212898",
-    "source_date": "1798321212",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-creative-strategist-producer-berlin-475364-praxipal",
-    "role": "Creative Strategist & Producer (m/f/d)",
-    "company": "praxipal",
+    "id": "arbeitnow-senior-site-reliability-engineer-token-factory-inference-platform-berlin-440731-nebius",
+    "role": "Senior Site Reliability Engineer — Token Factory (Inference Platform)",
+    "company": "Nebius",
     "location": "Berlin",
     "tags": [
-      "go-to-market"
+      "sre"
     ],
     "salary": {
       "min": null,
       "max": null,
       "currency": null
     },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/praxipal/creative-strategist-producer-berlin-475364",
-    "source_date": "1798321212",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/nebius/senior-site-reliability-engineer-token-factory-inference-platform-berlin-440731",
+    "source_date": "1798386928",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
   },
   {
-    "id": "arbeitnow-first-line-manager-all-genders-munich-338661-lio",
-    "role": "First Line Manager (all genders)",
-    "company": "Lio",
-    "location": "Munich Office",
+    "id": "arbeitnow-senior-backend-engineer-323331-nebius",
+    "role": "Senior Backend Engineer",
+    "company": "Nebius",
+    "location": "Remote (Worldwide)",
     "tags": [
-      "go-to-market"
+      "backend"
     ],
     "salary": {
       "min": null,
       "max": null,
       "currency": null
     },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/lio/first-line-manager-all-genders-munich-338661",
-    "source_date": "1798310412",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/nebius/senior-backend-engineer-323331",
+    "source_date": "1798386928",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
   },
   {
-    "id": "arbeitnow-director-sales-all-genders-munich-59322-lio",
-    "role": "Director Sales (all genders)",
-    "company": "Lio",
-    "location": "Munich Office",
+    "id": "arbeitnow-people-operations-manager-stuttgart-381235-flipgmbh",
+    "role": "People Operations Manager (m/w/d) – Stuttgart",
+    "company": "Flip GmbH",
+    "location": "Stuttgart",
     "tags": [
-      "go-to-market"
+      "general & administration"
     ],
     "salary": {
       "min": null,
       "max": null,
       "currency": null
     },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/lio/director-sales-all-genders-munich-59322",
-    "source_date": "1798310412",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/flip-gmbh/people-operations-manager-stuttgart-381235",
+    "source_date": "1798386019",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
   },
   {
-    "id": "arbeitnow-ai-automation-lead-berlin-32766-lemonmark",
-    "role": "AI & Automation Lead (f/m/x)",
-    "company": "Lemon Markets",
-    "location": "Berlin (Hybrid)",
-    "tags": [
-      "engineering"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/lemon-markets/ai-automation-lead-berlin-32766",
-    "source_date": "1798310411",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-39379-thextonar",
-    "role": "Unternehmensberater / Geschäftsführender Partner / CEO (m/w/d) Mittelstand",
-    "company": "thexton armstrong",
-    "location": "Berlin",
-    "tags": [
-      "remote",
-      "business consulting"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/thexton-armstrong/unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-39379",
-    "source_date": "1798304440",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-401040-thextonar",
-    "role": "Unternehmensberater / Geschäftsführender Partner / CEO (m/w/d) Mittelstand",
-    "company": "thexton armstrong",
-    "location": "Berlin",
-    "tags": [
-      "remote",
-      "business consulting"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/thexton-armstrong/unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-401040",
-    "source_date": "1798304440",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-337186-thextonar",
-    "role": "Unternehmensberater / Geschäftsführender Partner / CEO (m/w/d) Mittelstand",
-    "company": "thexton armstrong",
-    "location": "Berlin",
-    "tags": [
-      "remote",
-      "business consulting"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/thexton-armstrong/unternehmensberater-geschaftsfuhrender-partner-ceo-mittelstand-berlin-337186",
-    "source_date": "1798304440",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-founding-account-executive-dach-germany-406305-condukt",
-    "role": "Founding Account Executive (DACH)",
-    "company": "Condukt",
-    "location": "Germany",
+    "id": "arbeitnow-account-executive-southern-europe-1-central-european-time-135837-netbird",
+    "role": "Account Executive, Southern Europe",
+    "company": "NetBird",
+    "location": "+/-1 Central European Time",
     "tags": [
       "gtm"
     ],
@@ -1089,288 +895,32 @@
       "max": null,
       "currency": null
     },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/condukt/founding-account-executive-dach-germany-406305",
-    "source_date": "1798299612",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/netbird/account-executive-southern-europe-1-central-european-time-135837",
+    "source_date": "1798386019",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
   },
   {
-    "id": "arbeitnow-medizinische-fachangestellte-bochum-dahlhausen-493524-praxiseins",
-    "role": "Medizinische Fachangestellte (m/w/d)",
-    "company": "PraxisEins",
-    "location": "Linden Dahlhausen",
+    "id": "arbeitnow-technical-program-manager-ai-ml-berlin-180308-cuspai",
+    "role": "Technical Program Manager (AI/ML)",
+    "company": "Cuspai",
+    "location": "Berlin, DE",
     "tags": [
-      "mfa"
+      "program management"
     ],
     "salary": {
       "min": null,
       "max": null,
       "currency": null
     },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/praxiseins/medizinische-fachangestellte-bochum-dahlhausen-493524",
-    "source_date": "1798299612",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cuspai/technical-program-manager-ai-ml-berlin-180308",
+    "source_date": "1798386013",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
   },
   {
-    "id": "arbeitnow-remote-senior-ma-associate-berlin-320906-arsipagmb",
-    "role": "(Senior) M&A Associate (w/m/d)",
-    "company": "Arsipa GmbH",
-    "location": "Homeoffice",
-    "tags": [
-      "arsipa holding",
-      "remote"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/remote-senior-ma-associate-berlin-320906",
-    "source_date": "1798299086",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-spezialist-in-der-qualifizierung-und-softwarevalidierung-mensch-landkreis-bergstrasse-25917-lammhrgm",
-    "role": "Spezialist in der Qualifizierung und Softwarevalidierung (Mensch)",
-    "company": "Lamm HR GmbH",
-    "location": "Landkreis Bergstraße, Hessen, Deutschland",
-    "tags": [
-      "quality"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/lamm-hr-gmbh/spezialist-in-der-qualifizierung-und-softwarevalidierung-mensch-landkreis-bergstrasse-25917",
-    "source_date": "1798299085",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-executive-assistant-business-operations-manager-munich-119952-nanacomko",
-    "role": "Executive Assistant & Business Operations Manager (m/w/d)",
-    "company": "nanacom Kommunikationskollektiv GmbH",
-    "location": "Munich",
-    "tags": [
-      "business operations"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/nanacom-kommunikationskollektiv-gmbh/executive-assistant-business-operations-manager-munich-119952",
-    "source_date": "1798299055",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-senior-artist-manager-influencer-manager-berlin-411244-lionflence",
-    "role": "Senior Artist Manager / Influencer Manager (m/w/d)",
-    "company": "Lionflence",
-    "location": "Berlin",
-    "tags": [
-      "social media manager"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-berlin-411244",
-    "source_date": "1798293654",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-artist-manager-influencer-manager-berlin-157597-lionflence",
-    "role": "Artist Manager / Influencer Manager (m/w/d)",
-    "company": "Lionflence",
-    "location": "Berlin",
-    "tags": [
-      "social media manager"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-berlin-157597",
-    "source_date": "1798293654",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-junior-artist-manager-influencer-manager-berlin-109640-lionflence",
-    "role": "Junior Artist Manager / Influencer Manager (m/w/d)",
-    "company": "Lionflence",
-    "location": "Berlin",
-    "tags": [
-      "social media manager"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-berlin-109640",
-    "source_date": "1798293654",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-artist-manager-influencer-manager-mulheim-148409-lionflence",
-    "role": "Artist Manager / Influencer Manager (m/w/d)",
-    "company": "Lionflence",
-    "location": "Mülheim",
-    "tags": [
-      "social media manager"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/lionflence/artist-manager-influencer-manager-mulheim-148409",
-    "source_date": "1798293653",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-senior-artist-manager-influencer-manager-mulheim-383242-lionflence",
-    "role": "Senior Artist Manager / Influencer Manager (m/w/d)",
-    "company": "Lionflence",
-    "location": "Mülheim",
-    "tags": [
-      "social media manager"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/lionflence/senior-artist-manager-influencer-manager-mulheim-383242",
-    "source_date": "1798293653",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-junior-artist-manager-influencer-manager-mulheim-307527-lionflence",
-    "role": "Junior Artist Manager / Influencer Manager (m/w/d)",
-    "company": "Lionflence",
-    "location": "Mülheim",
-    "tags": [
-      "social media manager"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/lionflence/junior-artist-manager-influencer-manager-mulheim-307527",
-    "source_date": "1798293653",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-strategic-partner-manager-berlin-354288-priorlabs",
-    "role": "Strategic Partner Manager",
-    "company": "Prior Labs",
-    "location": "Berlin",
-    "tags": [
-      "go-to-market"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/prior-labs/strategic-partner-manager-berlin-354288",
-    "source_date": "1798288813",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-teamleiter-fulfillment-garching-bei-munchen-439725-rohlik",
-    "role": "Teamleiter Fulfillment (m/w/d)",
-    "company": "Rohlik",
-    "location": "Garching bei München, Germany",
-    "tags": [
-      "operations & supply chain"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/rohlik/teamleiter-fulfillment-garching-bei-munchen-439725",
-    "source_date": "1798288812",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-intern-machine-learning-12-months-gilching-262891-quantum-sy",
-    "role": "Intern - Machine Learning 12 months (m/f/d)",
-    "company": "Quantum-Systems GmbH",
-    "location": "Gilching, Bayern, Germany",
-    "tags": [
-      "student & early professionals"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/intern-machine-learning-12-months-gilching-262891",
-    "source_date": "1798288294",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-senior-community-manager-fur-redakteure-journalisten-regensburg-445147-cipsoftgm",
-    "role": "Senior Community Manager (m/w/d) für Redakteure & Journalisten",
-    "company": "CipSoft GmbH",
-    "location": "Regensburg, Bayern, Deutschland",
-    "tags": [
-      "community management"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/cipsoft-gmbh/senior-community-manager-fur-redakteure-journalisten-regensburg-445147",
-    "source_date": "1798288291",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-remote-senior-project-manager-intralogistics-and-robotics-337041-nomagic",
-    "role": "Senior Project Manager (Intralogistics and Robotics)",
-    "company": "Nomagic",
-    "location": "Remote",
-    "tags": [
-      "230 - customer support"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/nomagic/remote-senior-project-manager-intralogistics-and-robotics-337041",
-    "source_date": "1798286847",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-senior-project-manager-intralogistics-and-robotics-dortmund-73815-nomagic",
-    "role": "Senior Project Manager (Intralogistics and Robotics)",
-    "company": "Nomagic",
-    "location": "Dortmund",
-    "tags": [
-      "230 - customer support"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/nomagic/senior-project-manager-intralogistics-and-robotics-dortmund-73815",
-    "source_date": "1798286847",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-regional-sales-director-eastern-europe-germany-83556-jetsupport",
-    "role": "Regional Sales Director-Eastern Europe",
-    "company": "Jetsupport",
-    "location": "Germany",
+    "id": "arbeitnow-account-executive-steuerkanzleien-field-sales-bayern-munchen-281334-pennylane",
+    "role": "Account Executive – Steuerkanzleien (m/w/d) | Field Sales Bayern, München",
+    "company": "Pennylane",
+    "location": "München",
     "tags": [
       "sales"
     ],
@@ -1379,67 +929,66 @@
       "max": null,
       "currency": null
     },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/jetsupport/regional-sales-director-eastern-europe-germany-83556",
-    "source_date": "1798286846",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/pennylane/account-executive-steuerkanzleien-field-sales-bayern-munchen-281334",
+    "source_date": "1798386013",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
   },
   {
-    "id": "arbeitnow-head-of-capital-formation-platform-community-berlin-171230-p3a",
-    "role": "Head of Capital Formation, Platform & Community (m/w/d)",
-    "company": "P3A",
-    "location": "Berlin",
+    "id": "arbeitnow-account-executive-steuerkanzleien-field-sales-nrw-dusseldorf-450460-pennylane",
+    "role": "Account Executive – Steuerkanzleien (m/w/d) | Field Sales NRW, Düsseldorf",
+    "company": "Pennylane",
+    "location": "Düsseldorf",
     "tags": [
-      "public relations",
-      "corporate communication"
+      "sales"
     ],
     "salary": {
       "min": null,
       "max": null,
       "currency": null
     },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/p3a/head-of-capital-formation-platform-community-berlin-171230",
-    "source_date": "1798282861",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/pennylane/account-executive-steuerkanzleien-field-sales-nrw-dusseldorf-450460",
+    "source_date": "1798386013",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
   },
   {
-    "id": "arbeitnow-strategy-operations-germany-berlin-431310-pennylane",
-    "role": "Strategy & Operations - (m/w/d) - Germany 🇩🇪",
-    "company": "Pennylane De",
+    "id": "arbeitnow-account-executive-steuerkanzleien-remote-deutschland-5117-pennylane",
+    "role": "Account Executive – Steuerkanzleien (m/w/d) | Remote, Deutschland",
+    "company": "Pennylane",
+    "location": "Germany (remote)",
+    "tags": [
+      "sales"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/pennylane/account-executive-steuerkanzleien-remote-deutschland-5117",
+    "source_date": "1798386013",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-account-executive-steuerkanzleien-b2b-saas-fintech-berlin-433389-pennylane",
+    "role": "Account Executive – Steuerkanzleien (m/w/d) | B2B SaaS Fintech, Berlin",
+    "company": "Pennylane",
     "location": "Berlin Office",
     "tags": [
-      "strategy & operations"
+      "sales"
     ],
     "salary": {
       "min": null,
       "max": null,
       "currency": null
     },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/pennylane-de/strategy-operations-germany-berlin-431310",
-    "source_date": "1798278012",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/pennylane/account-executive-steuerkanzleien-b2b-saas-fintech-berlin-433389",
+    "source_date": "1798386013",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
   },
   {
-    "id": "arbeitnow-senior-people-partner-all-genders-berlin-63056-distribusi",
-    "role": "Senior People Partner (all genders)",
-    "company": "Distribusion Technologies",
-    "location": "Berlin, Berlin, Germany",
-    "tags": [
-      "people"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/senior-people-partner-all-genders-berlin-63056",
-    "source_date": "1798277493",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-praktikantin-brand-product-marketing-berlin-200038-ampereclou",
-    "role": "Praktikant*in Brand & Product Marketing (m/w/d)",
-    "company": "Amperecloud GmbH",
-    "location": "Berlin , Berlin, Germany",
+    "id": "arbeitnow-junior-growth-associate-berlin-418509-ostrom",
+    "role": "(Junior) Growth Associate",
+    "company": "Ostrom",
+    "location": "Berlin / Remote",
     "tags": [
       "marketing"
     ],
@@ -1448,171 +997,51 @@
       "max": null,
       "currency": null
     },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/amperecloud-gmbh/praktikantin-brand-product-marketing-berlin-200038",
-    "source_date": "1798277493",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/ostrom/junior-growth-associate-berlin-418509",
+    "source_date": "1798386012",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
   },
   {
-    "id": "arbeitnow-supply-chain-co-founder-head-of-product-100-remote-duisburg-364622-ewor",
-    "role": "Supply Chain Co-Founder / Head of Product (100 % remote) (m/f/d)",
-    "company": "Ewor",
-    "location": "Duisburg",
+    "id": "arbeitnow-ci-sales-lead-commercial-industrial-energy-berlin-276041-ostrom",
+    "role": "C&I Sales Lead (Commercial & Industrial Energy)",
+    "company": "Ostrom",
+    "location": "Berlin / Remote",
     "tags": [
-      "ewor"
+      "finance"
     ],
     "salary": {
       "min": null,
       "max": null,
       "currency": null
     },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/ewor/supply-chain-co-founder-head-of-product-100-remote-duisburg-364622",
-    "source_date": "1798268123",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/ostrom/ci-sales-lead-commercial-industrial-energy-berlin-276041",
+    "source_date": "1798386012",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
   },
   {
-    "id": "arbeitnow-mobility-co-founder-head-of-product-100-remote-stuttgart-256153-ewor",
-    "role": "Mobility Co-Founder / Head of Product (100 % remote) (m/f/d)",
-    "company": "Ewor",
-    "location": "Stuttgart",
+    "id": "arbeitnow-remote-senior-solution-architect-german-speaking-43490-sanity",
+    "role": "Senior Solution Architect (German speaking)",
+    "company": "Sanity",
+    "location": "Remote in Germany",
     "tags": [
-      "ewor"
+      "customer solutions"
     ],
     "salary": {
       "min": null,
       "max": null,
       "currency": null
     },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/ewor/mobility-co-founder-head-of-product-100-remote-stuttgart-256153",
-    "source_date": "1798268123",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/sanity/remote-senior-solution-architect-german-speaking-43490",
+    "source_date": "1798386012",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
   },
   {
-    "id": "arbeitnow-industry-40-co-founder-head-of-engineering-100-remote-chemnitz-343533-ewor",
-    "role": "Industry 4.0 Co-Founder / Head of Engineering (100 % remote) (m/f/d)",
-    "company": "Ewor",
-    "location": "Chemnitz",
-    "tags": [
-      "ewor"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/ewor/industry-40-co-founder-head-of-engineering-100-remote-chemnitz-343533",
-    "source_date": "1798268123",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-industrial-tech-co-founder-head-of-engineering-100-remote-dortmund-57024-ewor",
-    "role": "Industrial Tech Co-Founder / Head of Engineering (100 % remote) (m/f/d)",
-    "company": "Ewor",
-    "location": "Dortmund",
-    "tags": [
-      "ewor"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/ewor/industrial-tech-co-founder-head-of-engineering-100-remote-dortmund-57024",
-    "source_date": "1798268123",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-strategic-core-account-executive-retail-north-rhine-westphalia-70833-databricks",
-    "role": "Strategic Core Account Executive - Retail",
-    "company": "databricks",
-    "location": "North Rhine-Westphalia",
-    "tags": [
-      "enterprise sales"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/databricks/strategic-core-account-executive-retail-north-rhine-westphalia-70833",
-    "source_date": "1798268119",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-sr-forward-deployed-engineer-fde-fullstack-munich-459985-databricks",
-    "role": "Sr. Forward Deployed Engineer - FDE (Fullstack)",
-    "company": "databricks",
-    "location": "Munich",
-    "tags": [
-      "professional services operations"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/databricks/sr-forward-deployed-engineer-fde-fullstack-munich-459985",
-    "source_date": "1798268119",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-solutions-architect-public-sector-munich-397521-databricks",
-    "role": "Solutions Architect – Public Sector",
-    "company": "databricks",
-    "location": "Munich",
-    "tags": [
-      "field engineering - other"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/databricks/solutions-architect-public-sector-munich-397521",
-    "source_date": "1798268118",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-senior-specialist-assurance-and-audit-coordination-berlin-berlin-276552-bitpanda",
-    "role": "Senior Specialist, Assurance and Audit Coordination",
-    "company": "bitpanda",
-    "location": "Berlin, Berlin",
-    "tags": [
-      "legal & compliance & risk"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/bitpanda/senior-specialist-assurance-and-audit-coordination-berlin-berlin-276552",
-    "source_date": "1798268118",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-remote-senior-python-backend-engineer-berlin-427375-makersite",
-    "role": "Senior Python Backend Engineer (m/f/x)",
-    "company": "Makersite GmbH",
-    "location": "Remote job",
-    "tags": [
-      "technology",
-      "remote"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-427375",
-    "source_date": "1798267929",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-423951-virtual7g",
-    "role": "Lead Software Architect im Bereich Healthcare / GKV (m/w/d)",
-    "company": "virtual7 GmbH",
+    "id": "arbeitnow-remote-senior-consultant-sap-sd-s-4hana-sales-heidelberg-353447-cbscorpor",
+    "role": "Senior Consultant SAP SD (m/w/d) S/4HANA Sales",
+    "company": "cbs Corporate Business Solutions GmbH",
     "location": "Homeoffice",
     "tags": [
-      "customer cluster healthcare",
+      "operate",
       "remote"
     ],
     "salary": {
@@ -1620,17 +1049,17 @@
       "max": null,
       "currency": null
     },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-423951",
-    "source_date": "1798267927",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-sd-s-4hana-sales-heidelberg-353447",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
   },
   {
-    "id": "arbeitnow-remote-senior-it-recruiter-karlsruhe-394439-virtual7g",
-    "role": "Senior IT Recruiter (m/w/d)",
-    "company": "virtual7 GmbH",
+    "id": "arbeitnow-remote-senior-consultant-sap-fi-co-s-4hana-finance-heidelberg-118609-cbscorpor",
+    "role": "Senior Consultant SAP FI/CO (m/w/d) S/4HANA Finance",
+    "company": "cbs Corporate Business Solutions GmbH",
     "location": "Homeoffice",
     "tags": [
-      "core cluster recruiting",
+      "finance",
       "remote"
     ],
     "salary": {
@@ -1638,102 +1067,442 @@
       "max": null,
       "currency": null
     },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-it-recruiter-karlsruhe-394439",
-    "source_date": "1798267927",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-fi-co-s-4hana-finance-heidelberg-118609",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
   },
   {
-    "id": "arbeitnow-hochschulpraktikant-bei-der-werkfeuerwehr-leverkusen-248351-currentag",
-    "role": "Hochschulpraktikant bei der Werkfeuerwehr (m/w/d)",
-    "company": "CURRENTA GRUPPE",
-    "location": "Leverkusen, Nordrhein-Westfalen, Deutschland",
+    "id": "arbeitnow-senior-consultant-sap-fi-co-application-management-heidelberg-23569-cbscorpor",
+    "role": "Senior Consultant SAP FI/CO Application Management (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
     "tags": [
-      "cur - sit"
+      "ams"
     ],
     "salary": {
       "min": null,
       "max": null,
       "currency": null
     },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/currenta-gruppe/hochschulpraktikant-bei-der-werkfeuerwehr-leverkusen-248351",
-    "source_date": "1798267924",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-fi-co-application-management-heidelberg-23569",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
   },
   {
-    "id": "arbeitnow-paid-social-analytics-manager-munchen-161218-everdropg",
-    "role": "Paid Social & Analytics Manager (m/w/d)",
-    "company": "everdrop GmbH",
-    "location": "München, Bayern, Germany",
+    "id": "arbeitnow-senior-manager-sap-fi-co-s-4hana-finance-heidelberg-440724-cbscorpor",
+    "role": "(Senior) Manager SAP FI/CO (m/w/d) – S/4HANA Finance",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
     "tags": [
-      "marketing/communication"
+      "finance"
     ],
     "salary": {
       "min": null,
       "max": null,
       "currency": null
     },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/everdrop-gmbh/paid-social-analytics-manager-munchen-161218",
-    "source_date": "1798267920",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-manager-sap-fi-co-s-4hana-finance-heidelberg-440724",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
   },
   {
-    "id": "arbeitnow-werkstudentenstelle-praxissemester-digitalisierung-und-prozessmanagement-sigmaringen-379034-schaeferg",
-    "role": "Werkstudentenstelle / Praxissemester - Digitalisierung und Prozessmanagement (m/w/d)",
-    "company": "SCHAEFER GmbH",
-    "location": "Sigmaringen, Baden-Württemberg, Deutschland",
+    "id": "arbeitnow-senior-consultant-sap-data-transformation-migration-heidelberg-416540-cbscorpor",
+    "role": "Senior Consultant SAP Data Transformation & Migration (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
     "tags": [
-      "praxissemester"
+      "slt finance"
     ],
     "salary": {
       "min": null,
       "max": null,
       "currency": null
     },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/schaefer-gmbh/werkstudentenstelle-praxissemester-digitalisierung-und-prozessmanagement-sigmaringen-379034",
-    "source_date": "1798267919",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-data-transformation-migration-heidelberg-416540",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
   },
   {
-    "id": "arbeitnow-werkstudent-projektentwicklung-photovoltaik-berlijn-241189-novarnede",
-    "role": "Werkstudent (m/w/d) Projektentwicklung Photovoltaik",
-    "company": "Novar Nederland BV",
-    "location": "Berlijn, Berlijn, Duitsland",
+    "id": "arbeitnow-senior-consultant-sap-gts-heidelberg-369097-cbscorpor",
+    "role": "(Senior Consultant) SAP GTS (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
     "tags": [
-      "germany"
+      "gts"
     ],
     "salary": {
       "min": null,
       "max": null,
       "currency": null
     },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/novar-nederland-bv/werkstudent-projektentwicklung-photovoltaik-berlijn-241189",
-    "source_date": "1798267919",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-gts-heidelberg-369097",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
   },
   {
-    "id": "arbeitnow-senior-buchhalter-waiblingen-121240-rotzinger",
-    "role": "Senior Buchhalter (m/w/x)",
-    "company": "Rotzinger Group",
-    "location": "Waiblingen, Baden-Württemberg, Deutschland",
+    "id": "arbeitnow-senior-consultant-sap-analytics-cloud-sap-business-data-cloud-sap-bdc-heidelberg-374909-cbscorpor",
+    "role": "Senior Consultant SAP Analytics Cloud/ SAP Business Data Cloud (m/w/d) SAP BDC",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
     "tags": [
-      "rotzinger pharmapack"
+      "business analytics & planning (bi)"
     ],
     "salary": {
       "min": null,
       "max": null,
       "currency": null
     },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/rotzinger-group/senior-buchhalter-waiblingen-121240",
-    "source_date": "1798267918",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-analytics-cloud-sap-business-data-cloud-sap-bdc-heidelberg-374909",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
   },
   {
-    "id": "arbeitnow-remote-senior-staff-product-engineer-full-stack-koln-26050-epilotgmb",
-    "role": "Senior/Staff Product Engineer (Full Stack) (m/f/d)",
-    "company": "epilot GmbH",
-    "location": "Remote job",
+    "id": "arbeitnow-senior-consultant-sap-authorizations-berechtigungen-in-voll-oder-teilzeit-freiburg-im-breisgau-343390-cbscorpor",
+    "role": "(Senior) Consultant SAP Authorizations / Berechtigungen (m/w/d) in Voll- oder Teilzeit",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Freiburg im Breisgau, Baden-Württemberg, Deutschland",
     "tags": [
-      "tech",
+      "authorizations"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-authorizations-berechtigungen-in-voll-oder-teilzeit-freiburg-im-breisgau-343390",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-solution-architect-sap-mdm-heidelberg-195631-cbscorpor",
+    "role": "(Senior) Solution Architect SAP MDM (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "master data management"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-solution-architect-sap-mdm-heidelberg-195631",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-entwickler-sap-global-trade-services-gts-heidelberg-435396-cbscorpor",
+    "role": "Entwickler SAP Global Trade Services (GTS) (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "gts"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/entwickler-sap-global-trade-services-gts-heidelberg-435396",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-consultant-sap-basis-technology-heidelberg-390897-cbscorpor",
+    "role": "Senior Consultant SAP Basis Technology (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "basis"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-basis-technology-heidelberg-390897",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-manager-data-analytics-consulting-heidelberg-445654-cbscorpor",
+    "role": "Manager (m/w/d) Data & Analytics Consulting",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "business analytics & planning (bi)"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/manager-data-analytics-consulting-heidelberg-445654",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-consultant-change-management-heidelberg-5396-cbscorpor",
+    "role": "(Senior) Consultant Change Management (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "transformation management"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-change-management-heidelberg-5396",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-consultant-sap-treasury-risk-management-heidelberg-648-cbscorpor",
+    "role": "(Senior) Consultant (m/w/d) SAP Treasury & Risk Management",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "finance"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-treasury-risk-management-heidelberg-648",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-consultant-sap-s-4hana-public-cloud-finance-heidelberg-406587-cbscorpor",
+    "role": "(Senior) Consultant SAP S/4HANA Public Cloud Finance (w/m/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "finance"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-s-4hana-public-cloud-finance-heidelberg-406587",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-manager-sap-s-4hana-controlling-sap-co-heidelberg-133777-cbscorpor",
+    "role": "(Senior) Manager –  SAP S/4HANA Controlling (SAP CO) (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "finance"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-manager-sap-s-4hana-controlling-sap-co-heidelberg-133777",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-solution-architect-sap-datasphere-sap-business-data-cloud-heidelberg-279767-cbscorpor",
+    "role": "(Senior) Solution Architect (m/w/d) SAP Datasphere/ SAP Business Data Cloud",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "business analytics & planning (bi)"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-solution-architect-sap-datasphere-sap-business-data-cloud-heidelberg-279767",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-consultant-sap-cloud-und-process-integration-heidelberg-464858-cbscorpor",
+    "role": "Senior Consultant SAP Cloud und Process Integration (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "enterprise integration"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-cloud-und-process-integration-heidelberg-464858",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-consultant-architect-sap-business-technology-platform-sap-btp-heidelberg-96585-cbscorpor",
+    "role": "Senior Consultant / Architect SAP Business Technology Platform (SAP BTP) (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "cloud platform"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-architect-sap-business-technology-platform-sap-btp-heidelberg-96585",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-digital-architect-cloud-heidelberg-372859-cbscorpor",
+    "role": "Digital Architect Cloud (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "cloud platform"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/digital-architect-cloud-heidelberg-372859",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-sap-technical-consultant-solution-architect-heidelberg-256901-cbscorpor",
+    "role": "SAP Technical Consultant / Solution Architect (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "bat"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/sap-technical-consultant-solution-architect-heidelberg-256901",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-abap-entwickler-heidelberg-117436-cbscorpor",
+    "role": "(Senior) ABAP Entwickler (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "bat"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-abap-entwickler-heidelberg-117436",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-salesforce-crm-senior-consultant-heidelberg-258140-cbscorpor",
+    "role": "Salesforce CRM (Senior) Consultant (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "cx salesforce"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/salesforce-crm-senior-consultant-heidelberg-258140",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-learning-consultant-strategie-transformation-change-heidelberg-90451-cbscorpor",
+    "role": "Senior Learning Consultant – Strategie, Transformation & Change (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "transformation management"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-learning-consultant-strategie-transformation-change-heidelberg-90451",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-consultant-sap-ewm-fur-application-management-support-heidelberg-114932-cbscorpor",
+    "role": "(Senior) Consultant SAP EWM für Application Management Support (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "ams"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-ewm-fur-application-management-support-heidelberg-114932",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-consultant-sap-bi-im-application-management-support-heidelberg-225840-cbscorpor",
+    "role": "(Senior) Consultant SAP BI (m/w/d) im Application Management Support",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "ams"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-bi-im-application-management-support-heidelberg-225840",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-sap-senior-account-manager-heidelberg-12276-cbscorpor",
+    "role": "SAP (Senior) Account Manager (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "corporate sales & marketing"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/sap-senior-account-manager-heidelberg-12276",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-remote-senior-consultant-sap-successfactors-employee-central-munchen-143412-cbscorpor",
+    "role": "(Senior) Consultant SAP SuccessFactors – Employee Central (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Homeoffice",
+    "tags": [
+      "hcm",
       "remote"
     ],
     "salary": {
@@ -1741,15 +1510,630 @@
       "max": null,
       "currency": null
     },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/epilot-gmbh/remote-senior-staff-product-engineer-full-stack-koln-26050",
-    "source_date": "1798267918",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-successfactors-employee-central-munchen-143412",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
   },
   {
-    "id": "arbeitnow-people-ops-specialist-stuttgart-323111-sereactgm",
-    "role": "People Ops Specialist (m/f/d)",
-    "company": "Sereact GmbH",
-    "location": "Stuttgart Schockenriedstr. 17",
+    "id": "arbeitnow-senior-consultant-sap-security-heidelberg-410376-cbscorpor",
+    "role": "Senior Consultant SAP Security (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "managed cloud services"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-security-heidelberg-410376",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-consultant-global-e-invoicing-sap-fi-heidelberg-436836-cbscorpor",
+    "role": "(Senior) Consultant Global E-invoicing SAP FI  (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "managed cloud services"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-global-e-invoicing-sap-fi-heidelberg-436836",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-principal-consultant-sap-ibp-supply-chain-planning-heidelberg-35128-cbscorpor",
+    "role": "Senior / Principal Consultant SAP IBP (m/w/d) Supply Chain Planning",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "plan"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-principal-consultant-sap-ibp-supply-chain-planning-heidelberg-35128",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-business-consultant-supply-chain-planning-heidelberg-308757-cbscorpor",
+    "role": "Senior Business Consultant Supply Chain Planning (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "plan"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-business-consultant-supply-chain-planning-heidelberg-308757",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-consultant-sap-pp-ds-supply-chain-planning-heidelberg-36257-cbscorpor",
+    "role": "(Senior) Consultant SAP PP/DS (m/w/d) Supply Chain Planning",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "manufacturing erp"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-pp-ds-supply-chain-planning-heidelberg-36257",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-consultant-business-process-management-supply-chain-management-heidelberg-164391-cbscorpor",
+    "role": "(Senior) Consultant Business Process Management / Supply Chain Management (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "business process management & analytics (bpma)"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-business-process-management-supply-chain-management-heidelberg-164391",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-consultant-sap-dm-digital-manufacturing-heidelberg-91184-cbscorpor",
+    "role": "Senior Consultant SAP DM (m/w/d) Digital Manufacturing",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "manufacturing mes"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-dm-digital-manufacturing-heidelberg-91184",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-werkstudent-sap-beratung-heidelberg-144578-cbscorpor",
+    "role": "Werkstudent - SAP Beratung (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "operate"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/werkstudent-sap-beratung-heidelberg-144578",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-consultant-sap-mm-s-4hana-sourcing-and-procurement-heidelberg-448450-cbscorpor",
+    "role": "Senior Consultant SAP MM - S/4HANA Sourcing and Procurement (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "procure"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-mm-s-4hana-sourcing-and-procurement-heidelberg-448450",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-consultant-sap-pp-s-4hana-manufacturing-heidelberg-450717-cbscorpor",
+    "role": "Senior Consultant SAP PP - S/4HANA Manufacturing (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "manufacturing erp"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-pp-s-4hana-manufacturing-heidelberg-450717",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-consultant-sap-ppm-cpm-ps-heidelberg-126420-cbscorpor",
+    "role": "Senior Consultant SAP PPM/CPM/PS (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "design"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-ppm-cpm-ps-heidelberg-126420",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-consultant-sap-plm-heidelberg-424458-cbscorpor",
+    "role": "(Senior) Consultant SAP PLM (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "design"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-plm-heidelberg-424458",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-consultant-sap-qm-heidelberg-374725-cbscorpor",
+    "role": "Senior Consultant SAP QM (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "manufacturing erp"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-qm-heidelberg-374725",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-remote-solution-architect-sap-dm-dortmund-447217-cbscorpor",
+    "role": "Solution Architect SAP DM (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Homeoffice",
+    "tags": [
+      "manufacturing mes",
+      "remote"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-solution-architect-sap-dm-dortmund-447217",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-consultant-sap-pp-ps-pm-im-application-management-support-heidelberg-473602-cbscorpor",
+    "role": "(Senior) Consultant SAP PP/PS/PM im Application Management Support (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "ams"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-pp-ps-pm-im-application-management-support-heidelberg-473602",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-consultant-sap-le-mm-im-application-management-support-heidelberg-14737-cbscorpor",
+    "role": "(Senior) Consultant SAP LE/MM im Application Management Support (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "ams"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-le-mm-im-application-management-support-heidelberg-14737",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-remote-senior-consultant-sap-s-4hana-service-heidelberg-480937-cbscorpor",
+    "role": "Senior Consultant SAP S/4HANA Service (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Homeoffice",
+    "tags": [
+      "operate",
+      "remote"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-consultant-sap-s-4hana-service-heidelberg-480937",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-consultant-sap-system-performance-optimisation-heidelberg-53633-cbscorpor",
+    "role": "(Senior) Consultant SAP System Performance Optimisation (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "slt finance"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-sap-system-performance-optimisation-heidelberg-53633",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-expert-material-master-data-end-to-end-product-data-heidelberg-238115-cbscorpor",
+    "role": "(Senior) Expert Material Master Data  & End-to-End Product Data (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "master data management"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-expert-material-master-data-end-to-end-product-data-heidelberg-238115",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-consultant-supply-chain-performance-improvement-heidelberg-454825-cbscorpor",
+    "role": "Senior Consultant Supply Chain Performance Improvement (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "e2e value chain & integration"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-consultant-supply-chain-performance-improvement-heidelberg-454825",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-sap-hcm-payroll-consultant-all-genders-heidelberg-392016-cbscorpor",
+    "role": "(Senior) SAP HCM Payroll Consultant (all genders)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "hcm"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-sap-hcm-payroll-consultant-all-genders-heidelberg-392016",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-remote-senior-sap-successfactors-consultant-onboarding-heidelberg-372148-cbscorpor",
+    "role": "(Senior) SAP SuccessFactors Consultant – Onboarding (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Homeoffice",
+    "tags": [
+      "hcm",
+      "remote"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/remote-senior-sap-successfactors-consultant-onboarding-heidelberg-372148",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-sap-hcm-allrounder-heidelberg-121752-cbscorpor",
+    "role": "(Senior) SAP HCM Allrounder (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "hcm"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-sap-hcm-allrounder-heidelberg-121752",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-abap-hcm-developer-heidelberg-51062-cbscorpor",
+    "role": "(Senior) ABAP HCM Developer (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "hcm"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-abap-hcm-developer-heidelberg-51062",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-cloud-integration-specialist-heidelberg-468390-cbscorpor",
+    "role": "(Senior) Cloud Integration Specialist (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "hcm"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-cloud-integration-specialist-heidelberg-468390",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-sap-successfactors-consultant-learning-heidelberg-476101-cbscorpor",
+    "role": "(Senior) SAP SuccessFactors Consultant – Learning (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "hcm"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-sap-successfactors-consultant-learning-heidelberg-476101",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-sap-successfactors-consultant-compensation-performance-goals-heidelberg-221876-cbscorpor",
+    "role": "(Senior) SAP SuccessFactors Consultant – Compensation / Performance & Goals (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "hcm"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-sap-successfactors-consultant-compensation-performance-goals-heidelberg-221876",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-sap-successfactors-consultant-all-genders-employee-central-ec-payroll-heidelberg-485219-cbscorpor",
+    "role": "(Senior) SAP SuccessFactors Consultant (all genders) - Employee Central (EC) Payroll (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "hcm"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-sap-successfactors-consultant-all-genders-employee-central-ec-payroll-heidelberg-485219",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-hr-business-architect-successfactors-heidelberg-137770-cbscorpor",
+    "role": "HR Business Architect – SuccessFactors (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "hcm"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/hr-business-architect-successfactors-heidelberg-137770",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-sap-successfactors-consultant-employee-central-mit-schwerpunkt-integration-heidelberg-67339-cbscorpor",
+    "role": "(Senior) SAP SuccessFactors Consultant – Employee Central mit Schwerpunkt Integration (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "hcm"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-sap-successfactors-consultant-employee-central-mit-schwerpunkt-integration-heidelberg-67339",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-solution-architect-sap-successfactors-heidelberg-158562-cbscorpor",
+    "role": "Solution Architect SAP SuccessFactors (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "hcm"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/solution-architect-sap-successfactors-heidelberg-158562",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-sap-transformation-architect-heidelberg-426302-cbscorpor",
+    "role": "SAP Transformation Architect (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "slt finance"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/sap-transformation-architect-heidelberg-426302",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-werkstudent-ai-manager-support-heidelberg-110083-cbscorpor",
+    "role": "Werkstudent - AI Manager Support (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "transformation management"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/werkstudent-ai-manager-support-heidelberg-110083",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-ai-engineer-bautzen-78927-cbscorpor",
+    "role": "(Senior) AI Engineer (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Bautzen, Sachsen, Deutschland",
+    "tags": [
+      "cloud platform"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-ai-engineer-bautzen-78927",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-senior-sap-smartrecruiters-consultant-heidelberg-70676-cbscorpor",
+    "role": "(Senior) SAP SmartRecruiters Consultant (m/w/d)",
+    "company": "cbs Corporate Business Solutions GmbH",
+    "location": "Heidelberg, Baden-Württemberg, Deutschland",
+    "tags": [
+      "hcm"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cbs-corporate-business-solutions-gmbh/senior-sap-smartrecruiters-consultant-heidelberg-70676",
+    "source_date": "1798375888",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-enterprise-account-executive-berlin-192373-cosuno",
+    "role": "Enterprise Account Executive (f/m/d)",
+    "company": "Cosuno",
+    "location": "Berlin/Remote",
+    "tags": [
+      "enterprise"
+    ],
+    "salary": {
+      "min": null,
+      "max": null,
+      "currency": null
+    },
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/cosuno/enterprise-account-executive-berlin-192373",
+    "source_date": "1798375229",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
+  },
+  {
+    "id": "arbeitnow-management-associate-hagen-242734-dr.borsch",
+    "role": "Management Associate (m/w/d)",
+    "company": "Dr. Borsche GmbH",
+    "location": "Hagen",
     "tags": [
       "business operations"
     ],
@@ -1758,417 +2142,25 @@
       "max": null,
       "currency": null
     },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/people-ops-specialist-stuttgart-323111",
-    "source_date": "1798267223",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/dr-borsche-gmbh/management-associate-hagen-242734",
+    "source_date": "1798369243",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
   },
   {
-    "id": "arbeitnow-director-solutions-stuttgart-5303-sereactgm",
-    "role": "Director Solutions (m/f/d)",
-    "company": "Sereact GmbH",
-    "location": "Stuttgart Schockenriedstr. 17",
+    "id": "arbeitnow-senior-mechanical-engineer-aachen-431934-blacksemi",
+    "role": "Senior Mechanical Engineer (f/m/d)",
+    "company": "Black Semiconductor GmbH",
+    "location": "Aachen, Germany",
     "tags": [
-      "leadership"
+      "fab management"
     ],
     "salary": {
       "min": null,
       "max": null,
       "currency": null
     },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/sereact-gmbh/director-solutions-stuttgart-5303",
-    "source_date": "1798267223",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-operations-and-workforce-planning-manager-all-genders-berlin-247699-stackfuel",
-    "role": "Operations and Workforce Planning Manager (all genders)",
-    "company": "Stackfuel",
-    "location": "Berlin",
-    "tags": [
-      "operations"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/stackfuel/operations-and-workforce-planning-manager-all-genders-berlin-247699",
-    "source_date": "1798267213",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-legal-engineer-manager-germany-263490-harvey",
-    "role": "Legal Engineer Manager, Germany",
-    "company": "Harvey",
-    "location": "Germany",
-    "tags": [
-      "go to market"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/harvey/legal-engineer-manager-germany-263490",
-    "source_date": "1798267212",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-legal-engineer-transactional-or-in-house-germany-351036-harvey",
-    "role": "Legal Engineer (Transactional or In-house)",
-    "company": "Harvey",
-    "location": "Germany",
-    "tags": [
-      "go to market"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/harvey/legal-engineer-transactional-or-in-house-germany-351036",
-    "source_date": "1798267212",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-legal-innovation-partner-munich-404256-harvey",
-    "role": "Legal Innovation Partner, Munich",
-    "company": "Harvey",
-    "location": "Munich",
-    "tags": [
-      "go to market"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/harvey/legal-innovation-partner-munich-404256",
-    "source_date": "1798267212",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-project-manager-data-science-integrations-munich-459438-constructo",
-    "role": "Project Manager - Data Science Integrations",
-    "company": "Constructor",
-    "location": "Remote",
-    "tags": [
-      "product"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/constructor/project-manager-data-science-integrations-munich-459438",
-    "source_date": "1798267212",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-software-trainer-minerva-all-genders-berlin-munich-bavaria-467584-skdse",
-    "role": "Software Trainer Minerva (All genders)",
-    "company": "Skdse",
-    "location": "Berlin; Munich, Bavaria",
-    "tags": [
-      "minerva frontline"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/skdse/software-trainer-minerva-all-genders-berlin-munich-bavaria-467584",
-    "source_date": "1798257324",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-senior-radar-signal-processing-engineer-all-genders-munich-bavaria-41843-skdse",
-    "role": "Senior Radar Signal Processing Engineer (All Genders)",
-    "company": "Skdse",
-    "location": "Munich, Bavaria",
-    "tags": [
-      "engineering"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/skdse/senior-radar-signal-processing-engineer-all-genders-munich-bavaria-41843",
-    "source_date": "1798257324",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-recruitment-support-working-student-all-genders-berlin-munich-bavaria-158935-skdse",
-    "role": "Recruitment Support - Working Student (All genders)",
-    "company": "Skdse",
-    "location": "Berlin; Munich, Bavaria",
-    "tags": [
-      "talent acquisition"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/skdse/recruitment-support-working-student-all-genders-berlin-munich-bavaria-158935",
-    "source_date": "1798257324",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-forward-deployed-engineer-dach-munich-17436-telnyx",
-    "role": "Forward Deployed Engineer, DACH",
-    "company": "Telnyx",
-    "location": "Munich",
-    "tags": [
-      "sales"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/telnyx/forward-deployed-engineer-dach-munich-17436",
-    "source_date": "1798257324",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-senior-solutions-consultant-databricks-magdeburg-saxony-anhalt-313944-ultratende",
-    "role": "Senior Solutions Consultant – Databricks (m/f/d)",
-    "company": "Ultratendency",
-    "location": "Magdeburg, Saxony-Anhalt",
-    "tags": [
-      "engineering"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/ultratendency/senior-solutions-consultant-databricks-magdeburg-saxony-anhalt-313944",
-    "source_date": "1798257323",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-resident-solutions-architect-databricks-magdeburg-saxony-anhalt-491591-ultratende",
-    "role": "Resident Solutions Architect – Databricks (m/f/d)",
-    "company": "Ultratendency",
-    "location": "Magdeburg, Saxony-Anhalt",
-    "tags": [
-      "engineering"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/ultratendency/resident-solutions-architect-databricks-magdeburg-saxony-anhalt-491591",
-    "source_date": "1798257323",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-senior-social-media-manager-mensch-cologne-446497-wppmedia",
-    "role": "Senior Social Media Manager (Mensch)",
-    "company": "wppmedia",
-    "location": "Cologne",
-    "tags": [
-      "marketing"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/wppmedia/senior-social-media-manager-mensch-cologne-446497",
-    "source_date": "1798257322",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-remote-account-executive-commercial-public-accounts-330483-veeamsoftw",
-    "role": "Account Executive, Commercial - Public Accounts",
-    "company": "veeamsoftware",
-    "location": "Remote",
-    "tags": [
-      "field sales",
-      "central 1000030"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/veeamsoftware/remote-account-executive-commercial-public-accounts-330483",
-    "source_date": "1798257319",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-technical-product-lead-hamburg-477667-adjoe",
-    "role": "Technical Product Lead (f/m/d)",
-    "company": "adjoe",
-    "location": "Hamburg",
-    "tags": [
-      "adjoe"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/adjoe/technical-product-lead-hamburg-477667",
-    "source_date": "1798256422",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-lead-commercial-sales-munich-231388-theexplor",
-    "role": "Lead Commercial Sales",
-    "company": "The Exploration Company",
-    "location": "Munich",
-    "tags": [
-      "commercial"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/lead-commercial-sales-munich-231388",
-    "source_date": "1798256422",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-enterprise-systems-principal-munich-48689-theexplor",
-    "role": "Enterprise Systems Principal",
-    "company": "The Exploration Company",
-    "location": "Munich",
-    "tags": [
-      "digital systems"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/enterprise-systems-principal-munich-48689",
-    "source_date": "1798256422",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-remote-ai-process-forward-deployed-engineer-62163-camunda",
-    "role": "AI Process Forward Deployed Engineer",
-    "company": "Camunda",
-    "location": "Remote",
-    "tags": [
-      "sales"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-ai-process-forward-deployed-engineer-62163",
-    "source_date": "1798256420",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-gtm-engineer-sales-operations-crm-management-berlin-173932-pergolux",
-    "role": "GTM Engineer - Sales Operations CRM Management",
-    "company": "Pergolux",
-    "location": "Berlin | Global Team",
-    "tags": [
-      "sales"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/pergolux/gtm-engineer-sales-operations-crm-management-berlin-173932",
-    "source_date": "1798256416",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-enterprise-account-executive-public-sector-germany-munich-318963-mistral.ai",
-    "role": "Enterprise Account Executive, Public Sector, Germany",
-    "company": "Mistral.ai",
-    "location": "Munich",
-    "tags": [
-      "business"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/mistralai/enterprise-account-executive-public-sector-germany-munich-318963",
-    "source_date": "1798256416",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-head-of-propulsion-battery-system-all-genders-munich-349110-væridion",
-    "role": "Head of Propulsion Battery System (all genders)",
-    "company": "væridion",
-    "location": "Munich HQ",
-    "tags": [
-      "engineering"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/vaeridion/head-of-propulsion-battery-system-all-genders-munich-349110",
-    "source_date": "1798256415",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-mechanical-systems-engineer-landing-gear-all-genders-munich-409957-væridion",
-    "role": "Mechanical Systems Engineer - Landing Gear (all genders)",
-    "company": "væridion",
-    "location": "Munich HQ",
-    "tags": [
-      "engineering"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/vaeridion/mechanical-systems-engineer-landing-gear-all-genders-munich-409957",
-    "source_date": "1798256415",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-electrical-systems-designer-all-genders-munich-327423-væridion",
-    "role": "Electrical Systems Designer (all genders)",
-    "company": "væridion",
-    "location": "Munich HQ",
-    "tags": [
-      "engineering"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/vaeridion/electrical-systems-designer-all-genders-munich-327423",
-    "source_date": "1798256415",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
-  },
-  {
-    "id": "arbeitnow-talent-partner-all-genders-munich-184102-væridion",
-    "role": "Talent Partner (all genders)",
-    "company": "væridion",
-    "location": "Munich HQ",
-    "tags": [
-      "business"
-    ],
-    "salary": {
-      "min": null,
-      "max": null,
-      "currency": null
-    },
-    "apply_url": "https://www.arbeitnow.com/jobs/companies/vaeridion/talent-partner-all-genders-munich-184102",
-    "source_date": "1798256415",
-    "ingested_at": "2026-12-27T04:26:29.006182+00:00"
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/black-semiconductor-gmbh/senior-mechanical-engineer-aachen-431934",
+    "source_date": "1798364420",
+    "ingested_at": "2026-12-27T17:47:56.755015+00:00"
   }
 ]
